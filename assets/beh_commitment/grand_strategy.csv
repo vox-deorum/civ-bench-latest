@@ -27,6 +27,13 @@ group,GPT-OSS-120B-Simple-Per-5,GPT-OSS-120B-Simple,Per-5,GPT-OSS-120B-Simple | 
 group,GPT-OSS-120B-Simple-Per-5,GPT-OSS-120B-Simple,Per-5,GPT-OSS-120B-Simple | Per-5,48,24,grand_strategy_share_spaceship,Spaceship,,,0.15858509491928718,15.85850949192872,,,
 group,GPT-OSS-120B-Simple-Per-5,GPT-OSS-120B-Simple,Per-5,GPT-OSS-120B-Simple | Per-5,48,24,gs_switches,,,,,0.26916143609286775,,,
 group,GPT-OSS-120B-Simple-Per-5,GPT-OSS-120B-Simple,Per-5,GPT-OSS-120B-Simple | Per-5,48,24,gs_pivot,,,,,224.97368421052633,,,
+group,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,Opus-5.5-Simple | Every-turn,48,24,gs_main,Culture,Culture,Culture 50%,0.49600685216675094,49.600685216675096,88.57938794733793,0.10817280172939886,236.52631578947367
+group,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,Opus-5.5-Simple | Every-turn,48,24,grand_strategy_share_conquest,Conquest,,,0.19559369221373968,19.559369221373966,,,
+group,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,Opus-5.5-Simple | Every-turn,48,24,grand_strategy_share_culture,Culture,,,0.49600685216675094,49.600685216675096,,,
+group,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,Opus-5.5-Simple | Every-turn,48,24,grand_strategy_share_unitednations,UnitedNations,,,0.09488071415587211,9.48807141558721,,,
+group,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,Opus-5.5-Simple | Every-turn,48,24,grand_strategy_share_spaceship,Spaceship,,,0.21351874146363722,21.351874146363723,,,
+group,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,Opus-5.5-Simple | Every-turn,48,24,gs_switches,,,,,0.10817280172939886,,,
+group,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,Opus-5.5-Simple | Every-turn,48,24,gs_pivot,,,,,236.52631578947367,,,
 group,Opus-5.5-Simple-Per-5,Opus-5.5-Simple,Per-5,Opus-5.5-Simple | Per-5,48,24,gs_main,Culture,Culture,Culture 46%,0.45719486430536255,45.71948643053626,88.5499117466657,0.09336014195018871,219.64705882352942
 group,Opus-5.5-Simple-Per-5,Opus-5.5-Simple,Per-5,Opus-5.5-Simple | Per-5,48,24,grand_strategy_share_conquest,Conquest,,,0.17823112645307096,17.823112645307095,,,
 group,Opus-5.5-Simple-Per-5,Opus-5.5-Simple,Per-5,Opus-5.5-Simple | Per-5,48,24,grand_strategy_share_culture,Culture,,,0.45719486430536255,45.71948643053626,,,
@@ -41,13 +48,13 @@ group,Sonnet-5.5-Simple,Sonnet-5.5-Simple,Every-turn,Sonnet-5.5-Simple | Every-t
 group,Sonnet-5.5-Simple,Sonnet-5.5-Simple,Every-turn,Sonnet-5.5-Simple | Every-turn,48,24,grand_strategy_share_spaceship,Spaceship,,,0.16218775621677317,16.218775621677317,,,
 group,Sonnet-5.5-Simple,Sonnet-5.5-Simple,Every-turn,Sonnet-5.5-Simple | Every-turn,48,24,gs_switches,,,,,0.1183536606081831,,,
 group,Sonnet-5.5-Simple,Sonnet-5.5-Simple,Every-turn,Sonnet-5.5-Simple | Every-turn,48,24,gs_pivot,,,,,230.5909090909091,,,
-group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,48,24,gs_main,Culture,Culture,Culture 78%,0.7788685590957084,77.88685590957084,92.2689381614378,0.10642607071005843,255.42857142857142
-group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,48,24,grand_strategy_share_conquest,Conquest,,,0.13342871416108182,13.342871416108183,,,
-group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,48,24,grand_strategy_share_culture,Culture,,,0.7788685590957084,77.88685590957084,,,
-group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,48,24,grand_strategy_share_unitednations,UnitedNations,,,0.03137490007993605,3.137490007993605,,,
-group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,48,24,grand_strategy_share_spaceship,Spaceship,,,0.05632782666327369,5.632782666327369,,,
-group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,48,24,gs_switches,,,,,0.10642607071005843,,,
-group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,48,24,gs_pivot,,,,,255.42857142857142,,,
+group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,50,25,gs_main,Culture,Culture,Culture 77%,0.76771381673188,76.771381673188,92.57818063498028,0.10216902788165609,255.42857142857142
+group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,50,25,grand_strategy_share_conquest,Conquest,,,0.14809156559463857,14.809156559463856,,,
+group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,50,25,grand_strategy_share_culture,Culture,,,0.76771381673188,76.771381673188,,,
+group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,50,25,grand_strategy_share_unitednations,UnitedNations,,,0.030119904076738608,3.011990407673861,,,
+group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,50,25,grand_strategy_share_spaceship,Spaceship,,,0.05407471359674274,5.4074713596742745,,,
+group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,50,25,gs_switches,,,,,0.10216902788165609,,,
+group,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,Sonnet-5.5-Simple | Agentic,50,25,gs_pivot,,,,,255.42857142857142,,,
 group,Sonnet-5.5-Simple-Per-5,Sonnet-5.5-Simple,Per-5,Sonnet-5.5-Simple | Per-5,48,24,gs_main,Culture,Culture,Culture 59%,0.5937760723551403,59.37760723551403,84.27728709820782,0.1792363651453596,208.83333333333334
 group,Sonnet-5.5-Simple-Per-5,Sonnet-5.5-Simple,Per-5,Sonnet-5.5-Simple | Per-5,48,24,grand_strategy_share_conquest,Conquest,,,0.10715867836184811,10.715867836184811,,,
 group,Sonnet-5.5-Simple-Per-5,Sonnet-5.5-Simple,Per-5,Sonnet-5.5-Simple | Per-5,48,24,grand_strategy_share_culture,Culture,,,0.5937760723551403,59.37760723551403,,,
@@ -76,6 +83,13 @@ group,GLM-5.2-Simple-Per-5,GLM-5.2-Simple,Per-5,GLM-5.2-Simple | Per-5,48,24,gra
 group,GLM-5.2-Simple-Per-5,GLM-5.2-Simple,Per-5,GLM-5.2-Simple | Per-5,48,24,grand_strategy_share_spaceship,Spaceship,,,0.29675652569467376,29.675652569467378,,,
 group,GLM-5.2-Simple-Per-5,GLM-5.2-Simple,Per-5,GLM-5.2-Simple | Per-5,48,24,gs_switches,,,,,0.1033997433922084,,,
 group,GLM-5.2-Simple-Per-5,GLM-5.2-Simple,Per-5,GLM-5.2-Simple | Per-5,48,24,gs_pivot,,,,,253.625,,,
+group,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,GLM-5.3-Simple | Every-turn,56,28,gs_main,Conquest,Conquest,Conquest 27%,0.2672927826002118,26.72927826002118,85.92677568234934,0.33098550258060583,259.9428571428571
+group,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,GLM-5.3-Simple | Every-turn,56,28,grand_strategy_share_conquest,Conquest,,,0.2672927826002118,26.72927826002118,,,
+group,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,GLM-5.3-Simple | Every-turn,56,28,grand_strategy_share_culture,Culture,,,0.23482907543139028,23.482907543139028,,,
+group,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,GLM-5.3-Simple | Every-turn,56,28,grand_strategy_share_unitednations,UnitedNations,,,0.24475085036391664,24.475085036391665,,,
+group,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,GLM-5.3-Simple | Every-turn,56,28,grand_strategy_share_spaceship,Spaceship,,,0.25312729160448133,25.312729160448132,,,
+group,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,GLM-5.3-Simple | Every-turn,56,28,gs_switches,,,,,0.33098550258060583,,,
+group,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,GLM-5.3-Simple | Every-turn,56,28,gs_pivot,,,,,259.9428571428571,,,
 group,GLM-5.3-Simple-Per-5,GLM-5.3-Simple,Per-5,GLM-5.3-Simple | Per-5,48,24,gs_main,Conquest,Conquest,Conquest 33%,0.3296930000997782,32.96930000997782,85.87460737406973,0.21501852338124738,225.54545454545453
 group,GLM-5.3-Simple-Per-5,GLM-5.3-Simple,Per-5,GLM-5.3-Simple | Per-5,48,24,grand_strategy_share_conquest,Conquest,,,0.3296930000997782,32.96930000997782,,,
 group,GLM-5.3-Simple-Per-5,GLM-5.3-Simple,Per-5,GLM-5.3-Simple | Per-5,48,24,grand_strategy_share_culture,Culture,,,0.2672735526190302,26.727355261903018,,,
@@ -118,6 +132,13 @@ group,MiniMax-M3-Simple-Per-5,MiniMax-M3-Simple,Per-5,MiniMax-M3-Simple | Per-5,
 group,MiniMax-M3-Simple-Per-5,MiniMax-M3-Simple,Per-5,MiniMax-M3-Simple | Per-5,48,24,grand_strategy_share_spaceship,Spaceship,,,0.07271179549095076,7.271179549095076,,,
 group,MiniMax-M3-Simple-Per-5,MiniMax-M3-Simple,Per-5,MiniMax-M3-Simple | Per-5,48,24,gs_switches,,,,,0.026206358226413744,,,
 group,MiniMax-M3-Simple-Per-5,MiniMax-M3-Simple,Per-5,MiniMax-M3-Simple | Per-5,48,24,gs_pivot,,,,,91.4,,,
+group,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,MiniMax-M3.1-Flash-Simple | Agentic,48,24,gs_main,Culture,Culture,Culture 45%,0.44502320070120427,44.502320070120426,62.78468605138679,1.591138497659357,140.40425531914894
+group,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,MiniMax-M3.1-Flash-Simple | Agentic,48,24,grand_strategy_share_conquest,Conquest,,,0.1474235176536573,14.742351765365731,,,
+group,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,MiniMax-M3.1-Flash-Simple | Agentic,48,24,grand_strategy_share_culture,Culture,,,0.44502320070120427,44.502320070120426,,,
+group,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,MiniMax-M3.1-Flash-Simple | Agentic,48,24,grand_strategy_share_unitednations,UnitedNations,,,0.20321209847161747,20.321209847161747,,,
+group,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,MiniMax-M3.1-Flash-Simple | Agentic,48,24,grand_strategy_share_spaceship,Spaceship,,,0.2043411831735209,20.43411831735209,,,
+group,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,MiniMax-M3.1-Flash-Simple | Agentic,48,24,gs_switches,,,,,1.591138497659357,,,
+group,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,MiniMax-M3.1-Flash-Simple | Agentic,48,24,gs_pivot,,,,,140.40425531914894,,,
 group,MiniMax-M3.1-Flash-Simple-Per-5,MiniMax-M3.1-Flash-Simple,Per-5,MiniMax-M3.1-Flash-Simple | Per-5,48,24,gs_main,UnitedNations,United Nations,United Nations 32%,0.3178755166838634,31.78755166838634,68.46430435234264,0.946096527801593,166.58139534883722
 group,MiniMax-M3.1-Flash-Simple-Per-5,MiniMax-M3.1-Flash-Simple,Per-5,MiniMax-M3.1-Flash-Simple | Per-5,48,24,grand_strategy_share_conquest,Conquest,,,0.1878133656351407,18.78133656351407,,,
 group,MiniMax-M3.1-Flash-Simple-Per-5,MiniMax-M3.1-Flash-Simple,Per-5,MiniMax-M3.1-Flash-Simple | Per-5,48,24,grand_strategy_share_culture,Culture,,,0.27258496782649,27.258496782649,,,
@@ -160,6 +181,13 @@ group,DeepSeek-V4-Flash-Simple-Per-5,DeepSeek-V4-Flash-Simple,Per-5,DeepSeek-V4-
 group,DeepSeek-V4-Flash-Simple-Per-5,DeepSeek-V4-Flash-Simple,Per-5,DeepSeek-V4-Flash-Simple | Per-5,48,24,grand_strategy_share_spaceship,Spaceship,,,0.30505857032104744,30.505857032104746,,,
 group,DeepSeek-V4-Flash-Simple-Per-5,DeepSeek-V4-Flash-Simple,Per-5,DeepSeek-V4-Flash-Simple | Per-5,48,24,gs_switches,,,,,0.12035079640929587,,,
 group,DeepSeek-V4-Flash-Simple-Per-5,DeepSeek-V4-Flash-Simple,Per-5,DeepSeek-V4-Flash-Simple | Per-5,48,24,gs_pivot,,,,,259.1764705882353,,,
+group,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,DeepSeek-V4.1-Flash-1017-Simple | Agentic,48,24,gs_main,Spaceship,Spaceship,Spaceship 66%,0.6601307287122431,66.01307287122431,79.25880043126534,0.41243852297202627,127.58536585365853
+group,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,DeepSeek-V4.1-Flash-1017-Simple | Agentic,48,24,grand_strategy_share_conquest,Conquest,,,0.03086852324711496,3.086852324711496,,,
+group,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,DeepSeek-V4.1-Flash-1017-Simple | Agentic,48,24,grand_strategy_share_culture,Culture,,,0.22228963122292342,22.228963122292342,,,
+group,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,DeepSeek-V4.1-Flash-1017-Simple | Agentic,48,24,grand_strategy_share_unitednations,UnitedNations,,,0.08671111681771854,8.671111681771853,,,
+group,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,DeepSeek-V4.1-Flash-1017-Simple | Agentic,48,24,grand_strategy_share_spaceship,Spaceship,,,0.6601307287122431,66.01307287122431,,,
+group,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,DeepSeek-V4.1-Flash-1017-Simple | Agentic,48,24,gs_switches,,,,,0.41243852297202627,,,
+group,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,DeepSeek-V4.1-Flash-1017-Simple | Agentic,48,24,gs_pivot,,,,,127.58536585365853,,,
 group,DeepSeek-V4.1-Flash-1017-Simple-Per-5,DeepSeek-V4.1-Flash-1017-Simple,Per-5,DeepSeek-V4.1-Flash-1017-Simple | Per-5,48,24,gs_main,Spaceship,Spaceship,Spaceship 35%,0.3532331578695912,35.32331578695912,83.80026229060218,0.21426902777228932,203.97058823529412
 group,DeepSeek-V4.1-Flash-1017-Simple-Per-5,DeepSeek-V4.1-Flash-1017-Simple,Per-5,DeepSeek-V4.1-Flash-1017-Simple | Per-5,48,24,grand_strategy_share_conquest,Conquest,,,0.1471078510668214,14.71078510668214,,,
 group,DeepSeek-V4.1-Flash-1017-Simple-Per-5,DeepSeek-V4.1-Flash-1017-Simple,Per-5,DeepSeek-V4.1-Flash-1017-Simple | Per-5,48,24,grand_strategy_share_culture,Culture,,,0.29711594390719026,29.71159439071903,,,

@@ -1,2 +1,4 @@
 experiment,seed,seating_rotation,n_games,game_ids,keep_candidate_game_id,extra_game_ids
 claude-sonnet-5.5-standard-fixed-files-per-5,3,7,2,"87c1cdc6-decc-44c4-a49f-cbe59ebda883,d28caa3c-8b95-449a-8167-01b191a9ff61",87c1cdc6-decc-44c4-a49f-cbe59ebda883,d28caa3c-8b95-449a-8167-01b191a9ff61
+glm-5.3-standard-fixed,1,4,3,"c734a946-f5e8-4fb6-bc76-87ef9153a95a,84a8ab4b-0524-4901-8b59-4e2b4eba6a87,14ecab5e-ae5a-4b0f-a44c-45b831f8d35c",c734a946-f5e8-4fb6-bc76-87ef9153a95a,"84a8ab4b-0524-4901-8b59-4e2b4eba6a87,14ecab5e-ae5a-4b0f-a44c-45b831f8d35c"
+glm-5.3-standard-fixed,3,6,3,"511436d8-0bb9-4239-b8d5-30b77031b3ab,702e505c-0196-4d85-9422-fa8da3c680dc,b7ea1628-d53f-4df6-9d61-9760b8c284dc",511436d8-0bb9-4239-b8d5-30b77031b3ab,"702e505c-0196-4d85-9422-fa8da3c680dc,b7ea1628-d53f-4df6-9d61-9760b8c284dc"

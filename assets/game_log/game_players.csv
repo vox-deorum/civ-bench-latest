@@ -175,6 +175,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 02dc87e6-813f-499a-9ee0-fccd419d01bb,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,3030,2,393,False
 02dc87e6-813f-499a-9ee0-fccd419d01bb,6,GPT-6.1-Sol-Simple-Per-5,GPT-6.1-Sol-Simple,Per-5,False,gpt-6.1-sol,Austria,7,2584,4,393,False
 02dc87e6-813f-499a-9ee0-fccd419d01bb,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,3064,1,393,True
+02ee27d0-c7d9-4f46-aa2b-36d5b14a5148,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,2431,3,365,False
+02ee27d0-c7d9-4f46-aa2b-36d5b14a5148,1,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,The Ottomans,7,2711,1,365,True
+02ee27d0-c7d9-4f46-aa2b-36d5b14a5148,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,354,8,176,False
+02ee27d0-c7d9-4f46-aa2b-36d5b14a5148,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,1084,7,365,False
+02ee27d0-c7d9-4f46-aa2b-36d5b14a5148,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,1666,6,365,False
+02ee27d0-c7d9-4f46-aa2b-36d5b14a5148,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,2429,4,365,False
+02ee27d0-c7d9-4f46-aa2b-36d5b14a5148,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2472,2,365,False
+02ee27d0-c7d9-4f46-aa2b-36d5b14a5148,7,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Poland,0,2259,5,365,False
 030cda62-d936-4b59-83d2-9d5853646651,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2751,6,443,False
 030cda62-d936-4b59-83d2-9d5853646651,1,DeepSeek-V4-Flash-Simple,DeepSeek-V4-Flash-Simple,Every-turn,False,DeepSeek-V4-Flash,The Zulus,0,3815,3,443,False
 030cda62-d936-4b59-83d2-9d5853646651,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1737,8,443,False
@@ -415,6 +423,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 08022381-3367-46d1-8025-48c3aefa3745,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,1759,7,452,False
 08022381-3367-46d1-8025-48c3aefa3745,6,GPT-6-Astra-Simple-Agentic,GPT-6-Astra-Simple,Agentic,False,gpt-6-astra,Austria,0,2318,4,452,False
 08022381-3367-46d1-8025-48c3aefa3745,7,GPT-6-Astra-Simple-Agentic,GPT-6-Astra-Simple,Agentic,False,gpt-6-astra,Ethiopia,7,3400,3,452,False
+085a955e-dd09-4866-88fa-9beccc0fc7a0,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1783,5,430,False
+085a955e-dd09-4866-88fa-9beccc0fc7a0,1,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,The Zulus,7,1000,8,430,False
+085a955e-dd09-4866-88fa-9beccc0fc7a0,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,2572,3,430,False
+085a955e-dd09-4866-88fa-9beccc0fc7a0,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1872,4,430,False
+085a955e-dd09-4866-88fa-9beccc0fc7a0,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,5744,1,430,True
+085a955e-dd09-4866-88fa-9beccc0fc7a0,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,1742,6,430,False
+085a955e-dd09-4866-88fa-9beccc0fc7a0,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,3398,2,430,False
+085a955e-dd09-4866-88fa-9beccc0fc7a0,7,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Ethiopia,0,1162,7,430,False
 085b577b-dbaf-4dc6-a971-a5dd1f88f6cb,0,Sonnet-5.5-Simple,Sonnet-5.5-Simple,Every-turn,False,sonnet,Arabia,7,1439,6,327,False
 085b577b-dbaf-4dc6-a971-a5dd1f88f6cb,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,1796,5,436,False
 085b577b-dbaf-4dc6-a971-a5dd1f88f6cb,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1135,8,436,False
@@ -911,6 +927,22 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 1485cd73-a788-415d-9abb-0a840fbb012b,5,DeepSeek-V4.1-Flash-Simple,DeepSeek-V4.1-Flash-Simple,Every-turn,False,DeepSeek-V4.1-Flash,Denmark,7,3360,4,411,False
 1485cd73-a788-415d-9abb-0a840fbb012b,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,3820,3,411,True
 1485cd73-a788-415d-9abb-0a840fbb012b,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,4307,2,411,False
+14ecab5e-ae5a-4b0f-a44c-45b831f8d35c,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2785,4,435,True
+14ecab5e-ae5a-4b0f-a44c-45b831f8d35c,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3751,2,435,False
+14ecab5e-ae5a-4b0f-a44c-45b831f8d35c,2,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,China,0,1516,8,435,False
+14ecab5e-ae5a-4b0f-a44c-45b831f8d35c,3,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,Brazil,7,2080,6,435,False
+14ecab5e-ae5a-4b0f-a44c-45b831f8d35c,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,3696,3,435,False
+14ecab5e-ae5a-4b0f-a44c-45b831f8d35c,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,4144,1,435,False
+14ecab5e-ae5a-4b0f-a44c-45b831f8d35c,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2139,5,435,False
+14ecab5e-ae5a-4b0f-a44c-45b831f8d35c,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,1967,7,435,False
+150301cc-bb68-42b5-b4bb-32714b0e8c57,0,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,The Netherlands,0,2569,4,400,False
+150301cc-bb68-42b5-b4bb-32714b0e8c57,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,4421,1,400,False
+150301cc-bb68-42b5-b4bb-32714b0e8c57,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1839,7,400,False
+150301cc-bb68-42b5-b4bb-32714b0e8c57,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,1287,8,400,False
+150301cc-bb68-42b5-b4bb-32714b0e8c57,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,2027,6,400,False
+150301cc-bb68-42b5-b4bb-32714b0e8c57,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,3302,2,400,True
+150301cc-bb68-42b5-b4bb-32714b0e8c57,6,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Arabia,7,2702,3,400,False
+150301cc-bb68-42b5-b4bb-32714b0e8c57,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,2425,5,400,False
 15564bdd-0074-4a59-b513-7c24a27c8399,0,GPT-6-Luna-Simple,GPT-6-Luna-Simple,Every-turn,False,gpt-6-luna,Arabia,7,1445,8,440,False
 15564bdd-0074-4a59-b513-7c24a27c8399,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3689,3,452,False
 15564bdd-0074-4a59-b513-7c24a27c8399,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1483,7,452,False
@@ -959,6 +991,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 161614bc-e355-4c7f-b7f6-b1f8c4b452d2,5,GPT-6-Luna-Simple,GPT-6-Luna-Simple,Every-turn,False,gpt-6-luna,Austria,7,2202,5,475,False
 161614bc-e355-4c7f-b7f6-b1f8c4b452d2,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,4776,3,486,False
 161614bc-e355-4c7f-b7f6-b1f8c4b452d2,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,4490,4,486,False
+16373b7e-34e6-411f-b927-40bf041a75b1,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1479,8,381,False
+16373b7e-34e6-411f-b927-40bf041a75b1,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3471,3,411,False
+16373b7e-34e6-411f-b927-40bf041a75b1,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,3812,2,411,True
+16373b7e-34e6-411f-b927-40bf041a75b1,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,3070,4,411,False
+16373b7e-34e6-411f-b927-40bf041a75b1,4,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Mongolia,0,1768,6,411,False
+16373b7e-34e6-411f-b927-40bf041a75b1,5,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Austria,7,1492,7,411,False
+16373b7e-34e6-411f-b927-40bf041a75b1,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,2335,5,411,False
+16373b7e-34e6-411f-b927-40bf041a75b1,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,3976,1,411,False
 167de6c9-4743-4532-a81a-414bed64b31e,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,4248,2,439,False
 167de6c9-4743-4532-a81a-414bed64b31e,1,GPT-OSS-120B-Simple,GPT-OSS-120B-Simple,Every-turn,False,gpt-oss-120b,The Ottomans,7,6015,1,439,True
 167de6c9-4743-4532-a81a-414bed64b31e,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,742,8,439,False
@@ -1023,6 +1063,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 17928ac6-f296-4fa5-b926-19817be1b2c3,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1809,4,345,False
 17928ac6-f296-4fa5-b926-19817be1b2c3,6,Qwen-3.8-Flash-Next-Simple,Qwen-3.8-Flash-Next-Simple,Every-turn,False,Qwen-3.8-Flash-Next,Morocco,7,1550,5,339,False
 17928ac6-f296-4fa5-b926-19817be1b2c3,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,2093,3,345,False
+17b7fe96-983c-4a6d-955c-9c271a7c99a6,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1402,8,430,False
+17b7fe96-983c-4a6d-955c-9c271a7c99a6,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2431,3,430,False
+17b7fe96-983c-4a6d-955c-9c271a7c99a6,2,Qwen-3.8-Flash-Next-Simple-Per-5,Qwen-3.8-Flash-Next-Simple,Per-5,False,Qwen-3.8-Flash-Next,China,7,1802,7,430,False
+17b7fe96-983c-4a6d-955c-9c271a7c99a6,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1924,6,430,False
+17b7fe96-983c-4a6d-955c-9c271a7c99a6,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,4558,1,430,True
+17b7fe96-983c-4a6d-955c-9c271a7c99a6,5,Qwen-3.8-Flash-Next-Simple-Per-5,Qwen-3.8-Flash-Next-Simple,Per-5,False,Qwen-3.8-Flash-Next,Denmark,0,2321,4,430,False
+17b7fe96-983c-4a6d-955c-9c271a7c99a6,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2262,5,430,False
+17b7fe96-983c-4a6d-955c-9c271a7c99a6,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,3359,2,430,False
 17bc2376-3e55-423f-b656-2ee839eed035,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1871,5,415,False
 17bc2376-3e55-423f-b656-2ee839eed035,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3389,3,415,False
 17bc2376-3e55-423f-b656-2ee839eed035,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1646,7,415,False
@@ -1839,6 +1887,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 2eb51872-ed4c-45e8-97d4-239b684663fa,5,Qwen-3.6-27B-Simple-Per-5,Qwen-3.6-27B-Simple,Per-5,False,Qwen-3.6-27B,Brazil,0,1444,5,371,False
 2eb51872-ed4c-45e8-97d4-239b684663fa,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1317,6,371,False
 2eb51872-ed4c-45e8-97d4-239b684663fa,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,2581,3,371,False
+2eca292b-b9b9-4150-b8d1-0ad71cd742fe,0,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Arabia,0,950,7,413,False
+2eca292b-b9b9-4150-b8d1-0ad71cd742fe,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,4428,1,461,False
+2eca292b-b9b9-4150-b8d1-0ad71cd742fe,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,622,8,399,False
+2eca292b-b9b9-4150-b8d1-0ad71cd742fe,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,3614,2,461,False
+2eca292b-b9b9-4150-b8d1-0ad71cd742fe,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,3417,3,461,True
+2eca292b-b9b9-4150-b8d1-0ad71cd742fe,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,2703,6,461,False
+2eca292b-b9b9-4150-b8d1-0ad71cd742fe,6,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Austria,7,2993,5,461,False
+2eca292b-b9b9-4150-b8d1-0ad71cd742fe,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,3013,4,461,False
 2f515d21-1a73-495b-bdeb-d2291afafe20,0,Qwen-3.6-27B-Simple-Per-5,Qwen-3.6-27B-Simple,Per-5,False,Qwen-3.6-27B,France,0,2601,6,499,False
 2f515d21-1a73-495b-bdeb-d2291afafe20,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,4809,2,499,False
 2f515d21-1a73-495b-bdeb-d2291afafe20,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,3675,4,499,False
@@ -2319,6 +2375,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 3bcb82a6-ba93-4d84-b8f9-3b1f634e4903,5,GPT-6.1-Sol-Simple,GPT-6.1-Sol-Simple,Every-turn,False,gpt-6.1-sol,Denmark,0,2245,5,396,False
 3bcb82a6-ba93-4d84-b8f9-3b1f634e4903,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1981,8,396,False
 3bcb82a6-ba93-4d84-b8f9-3b1f634e4903,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,3003,4,396,True
+3bf58719-2594-4c4d-a682-f06c390993ed,0,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,False,opus,The Netherlands,7,1311,6,401,False
+3bf58719-2594-4c4d-a682-f06c390993ed,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,6827,1,420,True
+3bf58719-2594-4c4d-a682-f06c390993ed,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1719,4,420,False
+3bf58719-2594-4c4d-a682-f06c390993ed,3,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,False,opus,Spain,0,885,7,291,False
+3bf58719-2594-4c4d-a682-f06c390993ed,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,732,8,268,False
+3bf58719-2594-4c4d-a682-f06c390993ed,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,3398,2,420,False
+3bf58719-2594-4c4d-a682-f06c390993ed,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1608,5,420,False
+3bf58719-2594-4c4d-a682-f06c390993ed,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,2440,3,420,False
 3bf8e9f1-d1ad-40ce-bef1-96de1ddc38dc,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1140,8,388,False
 3bf8e9f1-d1ad-40ce-bef1-96de1ddc38dc,1,GPT-OSS-120B-Simple,GPT-OSS-120B-Simple,Every-turn,False,gpt-oss-120b,The Zulus,7,1514,5,416,False
 3bf8e9f1-d1ad-40ce-bef1-96de1ddc38dc,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1444,6,416,False
@@ -2527,6 +2591,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 42f64927-de72-4394-9474-892a1467ce2e,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,3615,3,422,False
 42f64927-de72-4394-9474-892a1467ce2e,6,DeepSeek-V4.1-Flash-Simple-Per-5,DeepSeek-V4.1-Flash-Simple,Per-5,False,DeepSeek-V4.1-Flash,Austria,7,2659,4,422,True
 42f64927-de72-4394-9474-892a1467ce2e,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,4889,1,422,False
+4335e9ea-15bc-4620-9677-4ce545d78fd4,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1326,8,365,False
+4335e9ea-15bc-4620-9677-4ce545d78fd4,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2218,4,365,False
+4335e9ea-15bc-4620-9677-4ce545d78fd4,2,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,China,0,1766,7,365,False
+4335e9ea-15bc-4620-9677-4ce545d78fd4,3,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Brazil,7,2254,3,365,True
+4335e9ea-15bc-4620-9677-4ce545d78fd4,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,2190,5,365,False
+4335e9ea-15bc-4620-9677-4ce545d78fd4,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,2065,6,365,False
+4335e9ea-15bc-4620-9677-4ce545d78fd4,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2448,2,365,False
+4335e9ea-15bc-4620-9677-4ce545d78fd4,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2651,1,365,False
 436b7162-a7c3-4c70-92f7-ced74da8ce5e,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1754,6,379,False
 436b7162-a7c3-4c70-92f7-ced74da8ce5e,1,Qwen-3.8-Flash-Next-Simple,Qwen-3.8-Flash-Next-Simple,Every-turn,False,Qwen-3.8-Flash-Next,The Zulus,0,2035,3,379,False
 436b7162-a7c3-4c70-92f7-ced74da8ce5e,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,2885,1,379,True
@@ -2567,6 +2639,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 43d149ef-4ebc-4492-ac8e-2f334e388c23,5,MiniMax-M3-Simple-Per-5,MiniMax-M3-Simple,Per-5,False,MiniMax-M3,Austria,7,1348,7,348,False
 43d149ef-4ebc-4492-ac8e-2f334e388c23,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,1651,5,449,False
 43d149ef-4ebc-4492-ac8e-2f334e388c23,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,2441,4,433,False
+440b6e61-4d3d-4bed-8b0c-20fa3f113c9c,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,2148,5,367,False
+440b6e61-4d3d-4bed-8b0c-20fa3f113c9c,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,4735,1,367,True
+440b6e61-4d3d-4bed-8b0c-20fa3f113c9c,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,2455,3,367,False
+440b6e61-4d3d-4bed-8b0c-20fa3f113c9c,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,941,7,367,False
+440b6e61-4d3d-4bed-8b0c-20fa3f113c9c,4,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,The Aztecs,0,2189,4,367,False
+440b6e61-4d3d-4bed-8b0c-20fa3f113c9c,5,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Brazil,7,1609,6,367,False
+440b6e61-4d3d-4bed-8b0c-20fa3f113c9c,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,932,8,324,False
+440b6e61-4d3d-4bed-8b0c-20fa3f113c9c,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,2873,2,367,False
 440f06c4-c5f1-4185-af21-835b50763206,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,6420,1,407,True
 440f06c4-c5f1-4185-af21-835b50763206,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,3311,3,407,False
 440f06c4-c5f1-4185-af21-835b50763206,2,GPT-OSS-120B-Simple,GPT-OSS-120B-Simple,Every-turn,False,gpt-oss-120b,France,7,1336,7,407,False
@@ -2607,6 +2687,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 453ce606-7368-4793-a911-2487346d3d5a,5,GPT-OSS-120B-Simple,GPT-OSS-120B-Simple,Every-turn,False,gpt-oss-120b,Austria,0,2170,5,428,False
 453ce606-7368-4793-a911-2487346d3d5a,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,3001,4,428,True
 453ce606-7368-4793-a911-2487346d3d5a,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,4319,3,428,False
+4594c9ac-1f0a-45e0-bc3e-a57e305e651e,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,1724,5,400,False
+4594c9ac-1f0a-45e0-bc3e-a57e305e651e,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,1359,6,400,False
+4594c9ac-1f0a-45e0-bc3e-a57e305e651e,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,4284,1,400,True
+4594c9ac-1f0a-45e0-bc3e-a57e305e651e,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,3445,2,400,False
+4594c9ac-1f0a-45e0-bc3e-a57e305e651e,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,1193,8,400,False
+4594c9ac-1f0a-45e0-bc3e-a57e305e651e,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1874,4,400,False
+4594c9ac-1f0a-45e0-bc3e-a57e305e651e,6,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Arabia,0,1320,7,315,False
+4594c9ac-1f0a-45e0-bc3e-a57e305e651e,7,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Poland,7,2110,3,400,False
 45becbc4-3e19-4aab-8255-8d5691271a19,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,3449,3,433,False
 45becbc4-3e19-4aab-8255-8d5691271a19,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,4357,1,433,True
 45becbc4-3e19-4aab-8255-8d5691271a19,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,3238,4,433,False
@@ -2815,6 +2903,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 4af90828-1cc3-47a6-8f1c-0fced2d06627,5,DeepSeek-V4.1-Flash-1017-Simple-Per-5,DeepSeek-V4.1-Flash-1017-Simple,Per-5,False,DeepSeek-V4.1-Flash-1017,Denmark,7,2883,6,426,False
 4af90828-1cc3-47a6-8f1c-0fced2d06627,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,3178,4,426,True
 4af90828-1cc3-47a6-8f1c-0fced2d06627,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,4983,1,426,False
+4b163860-3192-4605-9a10-5b876dd82b50,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,1824,3,354,False
+4b163860-3192-4605-9a10-5b876dd82b50,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,6020,1,354,True
+4b163860-3192-4605-9a10-5b876dd82b50,2,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,France,7,591,8,321,False
+4b163860-3192-4605-9a10-5b876dd82b50,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,1400,5,354,False
+4b163860-3192-4605-9a10-5b876dd82b50,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,975,7,354,False
+4b163860-3192-4605-9a10-5b876dd82b50,5,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Brazil,0,1157,6,354,False
+4b163860-3192-4605-9a10-5b876dd82b50,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1749,4,354,False
+4b163860-3192-4605-9a10-5b876dd82b50,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,1952,2,354,False
 4b39eca2-bb18-42b7-a618-b35371523a87,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2791,6,499,False
 4b39eca2-bb18-42b7-a618-b35371523a87,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,4231,3,499,False
 4b39eca2-bb18-42b7-a618-b35371523a87,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,4480,2,499,False
@@ -2911,6 +3007,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 4cf3c59f-4ce4-4461-a65d-256f8d51de94,5,GLM-5.2-Simple-Per-5,GLM-5.2-Simple,Per-5,False,GLM-5.2,Austria,0,1414,6,340,False
 4cf3c59f-4ce4-4461-a65d-256f8d51de94,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,1691,4,340,False
 4cf3c59f-4ce4-4461-a65d-256f8d51de94,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,2191,3,340,False
+4d0f5e8b-7044-448b-ac71-b16ef046daf3,0,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,False,opus,France,0,1670,6,460,False
+4d0f5e8b-7044-448b-ac71-b16ef046daf3,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,7874,1,460,True
+4d0f5e8b-7044-448b-ac71-b16ef046daf3,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,4118,3,460,False
+4d0f5e8b-7044-448b-ac71-b16ef046daf3,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,1305,7,415,False
+4d0f5e8b-7044-448b-ac71-b16ef046daf3,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,1026,8,364,False
+4d0f5e8b-7044-448b-ac71-b16ef046daf3,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2558,4,460,False
+4d0f5e8b-7044-448b-ac71-b16ef046daf3,6,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,False,opus,Morocco,7,2211,5,460,False
+4d0f5e8b-7044-448b-ac71-b16ef046daf3,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,4271,2,460,False
 4d3bd16b-5324-468a-931c-dbdf8b314f23,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,3426,2,450,False
 4d3bd16b-5324-468a-931c-dbdf8b314f23,1,Qwen-3.8-27B-Simple-Per-5,Qwen-3.8-27B-Simple,Per-5,False,Qwen-3.8-27B,The Ottomans,0,2277,4,450,False
 4d3bd16b-5324-468a-931c-dbdf8b314f23,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,8618,1,450,True
@@ -3063,6 +3167,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 510af427-d87e-458f-a050-a97a61afec7b,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,541,8,245,False
 510af427-d87e-458f-a050-a97a61afec7b,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2121,4,381,False
 510af427-d87e-458f-a050-a97a61afec7b,7,GPT-6.1-Sol-Simple-Agentic,GPT-6.1-Sol-Simple,Agentic,False,gpt-6.1-sol,Ethiopia,0,2486,3,381,False
+511436d8-0bb9-4239-b8d5-30b77031b3ab,0,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,France,0,1150,8,465,False
+511436d8-0bb9-4239-b8d5-30b77031b3ab,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,5171,1,465,True
+511436d8-0bb9-4239-b8d5-30b77031b3ab,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,4744,2,465,False
+511436d8-0bb9-4239-b8d5-30b77031b3ab,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,1545,5,465,False
+511436d8-0bb9-4239-b8d5-30b77031b3ab,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,4535,4,465,False
+511436d8-0bb9-4239-b8d5-30b77031b3ab,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1308,7,389,False
+511436d8-0bb9-4239-b8d5-30b77031b3ab,6,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,Morocco,7,1477,6,465,False
+511436d8-0bb9-4239-b8d5-30b77031b3ab,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,4591,3,465,False
 5123f87b-a27b-4461-8b84-c65558f024c9,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2985,5,413,False
 5123f87b-a27b-4461-8b84-c65558f024c9,1,Sonnet-5.5-Simple-Per-5,Sonnet-5.5-Simple,Per-5,False,sonnet,The Zulus,0,1025,8,285,False
 5123f87b-a27b-4461-8b84-c65558f024c9,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,2896,6,413,False
@@ -3559,6 +3671,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 5de9400b-6fe5-4a81-ad6e-4abeedd2debb,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,4246,3,436,True
 5de9400b-6fe5-4a81-ad6e-4abeedd2debb,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1811,6,436,False
 5de9400b-6fe5-4a81-ad6e-4abeedd2debb,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,3780,4,436,False
+5e2c3a0b-621e-4563-971d-3dab85398fc0,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,2285,5,422,True
+5e2c3a0b-621e-4563-971d-3dab85398fc0,1,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,The Ottomans,7,3390,1,422,False
+5e2c3a0b-621e-4563-971d-3dab85398fc0,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,387,8,175,False
+5e2c3a0b-621e-4563-971d-3dab85398fc0,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,2729,3,422,False
+5e2c3a0b-621e-4563-971d-3dab85398fc0,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,1123,7,422,False
+5e2c3a0b-621e-4563-971d-3dab85398fc0,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,2227,6,422,False
+5e2c3a0b-621e-4563-971d-3dab85398fc0,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2649,4,422,False
+5e2c3a0b-621e-4563-971d-3dab85398fc0,7,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Poland,0,3107,2,422,False
 5e91d88e-7d1b-4ff7-89d4-f796bfcf548d,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,1695,5,360,False
 5e91d88e-7d1b-4ff7-89d4-f796bfcf548d,1,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,False,sonnet,The Ottomans,0,2714,3,360,False
 5e91d88e-7d1b-4ff7-89d4-f796bfcf548d,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1093,8,360,False
@@ -4159,6 +4279,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 6d5df3f2-e129-4d89-b2dc-e49d0c5847df,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1379,5,347,False
 6d5df3f2-e129-4d89-b2dc-e49d0c5847df,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,1038,6,381,False
 6d5df3f2-e129-4d89-b2dc-e49d0c5847df,7,DeepSeek-V4.1-Flash-Simple,DeepSeek-V4.1-Flash-Simple,Every-turn,False,DeepSeek-V4.1-Flash,Songhai,0,3048,2,381,False
+6d87e91d-3d90-4617-aedd-3868d59d5404,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,1353,6,430,False
+6d87e91d-3d90-4617-aedd-3868d59d5404,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,1173,8,387,False
+6d87e91d-3d90-4617-aedd-3868d59d5404,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,2564,3,425,False
+6d87e91d-3d90-4617-aedd-3868d59d5404,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,1341,7,430,False
+6d87e91d-3d90-4617-aedd-3868d59d5404,4,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,The Aztecs,0,7172,1,430,True
+6d87e91d-3d90-4617-aedd-3868d59d5404,5,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,Brazil,7,1982,4,430,False
+6d87e91d-3d90-4617-aedd-3868d59d5404,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1888,5,430,False
+6d87e91d-3d90-4617-aedd-3868d59d5404,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,2661,2,430,False
 6de93a12-3926-4e84-9373-e2ef03a62fe0,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,4944,2,459,True
 6de93a12-3926-4e84-9373-e2ef03a62fe0,1,Kimi-K2.6-Simple,Kimi-K2.6-Simple,Every-turn,False,Kimi-K2.6,The Ottomans,7,5631,1,459,False
 6de93a12-3926-4e84-9373-e2ef03a62fe0,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,550,8,209,False
@@ -4215,6 +4343,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 6f5913a4-95c8-462a-8c72-1d99d4d172b9,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,2258,5,370,False
 6f5913a4-95c8-462a-8c72-1d99d4d172b9,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2679,3,370,True
 6f5913a4-95c8-462a-8c72-1d99d4d172b9,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,2121,6,370,False
+6fb14489-6f10-4208-b20d-8ce6efa234a1,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,801,8,365,False
+6fb14489-6f10-4208-b20d-8ce6efa234a1,1,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,The Zulus,0,2390,5,408,False
+6fb14489-6f10-4208-b20d-8ce6efa234a1,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1153,7,408,False
+6fb14489-6f10-4208-b20d-8ce6efa234a1,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,4050,2,408,False
+6fb14489-6f10-4208-b20d-8ce6efa234a1,4,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Polynesia,7,3202,3,408,False
+6fb14489-6f10-4208-b20d-8ce6efa234a1,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,4543,1,408,False
+6fb14489-6f10-4208-b20d-8ce6efa234a1,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2479,4,408,True
+6fb14489-6f10-4208-b20d-8ce6efa234a1,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2001,6,408,False
 700299df-e734-4a33-a88e-3cb7c26613bf,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1418,5,373,False
 700299df-e734-4a33-a88e-3cb7c26613bf,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2679,2,373,False
 700299df-e734-4a33-a88e-3cb7c26613bf,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,728,8,237,False
@@ -4231,6 +4367,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 702bf859-5bed-4319-bbdf-b08cafae3ec9,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,590,8,248,False
 702bf859-5bed-4319-bbdf-b08cafae3ec9,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2160,3,384,False
 702bf859-5bed-4319-bbdf-b08cafae3ec9,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,1464,5,418,False
+702e505c-0196-4d85-9422-fa8da3c680dc,0,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,France,0,1770,6,374,False
+702e505c-0196-4d85-9422-fa8da3c680dc,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2457,4,374,False
+702e505c-0196-4d85-9422-fa8da3c680dc,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,2842,2,374,True
+702e505c-0196-4d85-9422-fa8da3c680dc,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,1895,5,374,False
+702e505c-0196-4d85-9422-fa8da3c680dc,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,1172,8,374,False
+702e505c-0196-4d85-9422-fa8da3c680dc,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1406,7,374,False
+702e505c-0196-4d85-9422-fa8da3c680dc,6,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,Morocco,7,2499,3,374,False
+702e505c-0196-4d85-9422-fa8da3c680dc,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,2990,1,374,False
 709fba6f-7b1c-4873-bc0d-a56ddb33847f,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,2585,3,400,False
 709fba6f-7b1c-4873-bc0d-a56ddb33847f,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,4202,1,400,False
 709fba6f-7b1c-4873-bc0d-a56ddb33847f,2,Jev!,Jev!,Every-turn,False,jev-latest,France,0,699,8,317,False
@@ -4383,6 +4527,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 753c5c4a-c9af-42c1-a8ca-4627e99e1f6a,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1693,5,317,False
 753c5c4a-c9af-42c1-a8ca-4627e99e1f6a,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1927,4,317,False
 753c5c4a-c9af-42c1-a8ca-4627e99e1f6a,7,GPT-6.1-Sol-Simple-Per-5,GPT-6.1-Sol-Simple,Per-5,False,gpt-6.1-sol,Poland,0,2438,1,317,True
+756ded29-c3ef-4489-af9e-1133a0de02cf,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,640,8,272,False
+756ded29-c3ef-4489-af9e-1133a0de02cf,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,1421,7,368,False
+756ded29-c3ef-4489-af9e-1133a0de02cf,2,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,China,0,4692,1,392,True
+756ded29-c3ef-4489-af9e-1133a0de02cf,3,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Brazil,7,3275,3,392,False
+756ded29-c3ef-4489-af9e-1133a0de02cf,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,2555,5,392,False
+756ded29-c3ef-4489-af9e-1133a0de02cf,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,2699,4,392,False
+756ded29-c3ef-4489-af9e-1133a0de02cf,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1694,6,392,False
+756ded29-c3ef-4489-af9e-1133a0de02cf,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,3759,2,392,False
 75b2962c-6a7e-4ddf-9f7a-b9caa9a4866b,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1469,7,379,False
 75b2962c-6a7e-4ddf-9f7a-b9caa9a4866b,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2545,2,379,False
 75b2962c-6a7e-4ddf-9f7a-b9caa9a4866b,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,2595,1,379,True
@@ -4527,6 +4679,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 799eb7a2-09de-4302-8c2b-fbfc0a7f23e1,5,DeepSeek-V4-Flash-Simple-Per-5,DeepSeek-V4-Flash-Simple,Per-5,False,DeepSeek-V4-Flash,Brazil,7,2364,3,383,False
 799eb7a2-09de-4302-8c2b-fbfc0a7f23e1,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1789,5,383,False
 799eb7a2-09de-4302-8c2b-fbfc0a7f23e1,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,3314,2,383,True
+79a35edb-4302-4831-8721-b81e646b07d8,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,3372,2,384,True
+79a35edb-4302-4831-8721-b81e646b07d8,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3852,1,384,False
+79a35edb-4302-4831-8721-b81e646b07d8,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1585,7,384,False
+79a35edb-4302-4831-8721-b81e646b07d8,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1374,8,384,False
+79a35edb-4302-4831-8721-b81e646b07d8,4,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Polynesia,0,1647,6,384,False
+79a35edb-4302-4831-8721-b81e646b07d8,5,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Denmark,7,1730,5,384,False
+79a35edb-4302-4831-8721-b81e646b07d8,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2556,3,384,False
+79a35edb-4302-4831-8721-b81e646b07d8,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2254,4,384,False
 79de8260-ada3-4659-82e3-2bb855c23c11,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,2867,2,364,True
 79de8260-ada3-4659-82e3-2bb855c23c11,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,3549,1,364,False
 79de8260-ada3-4659-82e3-2bb855c23c11,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1621,7,364,False
@@ -4615,6 +4775,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 7c3ed031-20e1-4981-98ce-478d161fb16c,5,Sonnet-5.5-Simple,Sonnet-5.5-Simple,Every-turn,False,sonnet,Brazil,0,1353,7,421,False
 7c3ed031-20e1-4981-98ce-478d161fb16c,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2335,5,421,False
 7c3ed031-20e1-4981-98ce-478d161fb16c,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,6060,1,421,True
+7c6defb6-4da6-44c5-b397-3cf84b830b69,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,3445,2,439,False
+7c6defb6-4da6-44c5-b397-3cf84b830b69,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,4493,1,439,False
+7c6defb6-4da6-44c5-b397-3cf84b830b69,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1661,6,439,False
+7c6defb6-4da6-44c5-b397-3cf84b830b69,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,2365,5,439,False
+7c6defb6-4da6-44c5-b397-3cf84b830b69,4,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,False,sonnet,Polynesia,0,1261,8,439,False
+7c6defb6-4da6-44c5-b397-3cf84b830b69,5,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,False,sonnet,Denmark,7,1319,7,398,False
+7c6defb6-4da6-44c5-b397-3cf84b830b69,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,3114,4,439,True
+7c6defb6-4da6-44c5-b397-3cf84b830b69,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,3256,3,439,False
 7c88d2aa-7350-4a73-bc39-539e6c1a47de,0,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Arabia,7,1286,7,354,False
 7c88d2aa-7350-4a73-bc39-539e6c1a47de,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2426,3,354,False
 7c88d2aa-7350-4a73-bc39-539e6c1a47de,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1221,8,330,False
@@ -4743,6 +4911,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 7f1a72d8-b36f-47d1-a17a-2e8526a6e66e,5,Jev!,Jev!,Every-turn,False,jev-latest,Austria,7,1443,7,300,False
 7f1a72d8-b36f-47d1-a17a-2e8526a6e66e,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,1648,6,348,False
 7f1a72d8-b36f-47d1-a17a-2e8526a6e66e,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,2286,3,348,False
+7f2fd9a3-9196-493a-afb7-1dfd954019b0,0,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,The Netherlands,7,2147,4,422,False
+7f2fd9a3-9196-493a-afb7-1dfd954019b0,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,4174,2,422,False
+7f2fd9a3-9196-493a-afb7-1dfd954019b0,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1080,8,422,False
+7f2fd9a3-9196-493a-afb7-1dfd954019b0,3,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Spain,0,3743,3,422,False
+7f2fd9a3-9196-493a-afb7-1dfd954019b0,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,2068,5,421,False
+7f2fd9a3-9196-493a-afb7-1dfd954019b0,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1948,6,422,False
+7f2fd9a3-9196-493a-afb7-1dfd954019b0,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1092,7,297,False
+7f2fd9a3-9196-493a-afb7-1dfd954019b0,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,5007,1,422,True
 801e526d-7370-4b9b-9144-35f70d9d441e,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,2224,4,369,False
 801e526d-7370-4b9b-9144-35f70d9d441e,1,GLM-5.3-Flash-Simple,GLM-5.3-Flash-Simple,Every-turn,False,GLM-5.3-Flash,The Zulus,7,2242,3,369,False
 801e526d-7370-4b9b-9144-35f70d9d441e,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,3226,1,369,True
@@ -4879,6 +5055,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 82736812-b923-4242-8b30-cce7ae97b4f9,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,930,8,400,False
 82736812-b923-4242-8b30-cce7ae97b4f9,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1359,6,400,False
 82736812-b923-4242-8b30-cce7ae97b4f9,7,GPT-6.1-Sol-Simple,GPT-6.1-Sol-Simple,Every-turn,False,gpt-6.1-sol,Ethiopia,0,2977,2,400,False
+828a65dd-d541-4115-8cf7-d5c903c4e2dc,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1652,7,417,False
+828a65dd-d541-4115-8cf7-d5c903c4e2dc,1,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,The Zulus,7,2984,2,417,False
+828a65dd-d541-4115-8cf7-d5c903c4e2dc,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,762,8,283,False
+828a65dd-d541-4115-8cf7-d5c903c4e2dc,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,2948,3,417,False
+828a65dd-d541-4115-8cf7-d5c903c4e2dc,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,3591,1,417,True
+828a65dd-d541-4115-8cf7-d5c903c4e2dc,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,2235,6,417,False
+828a65dd-d541-4115-8cf7-d5c903c4e2dc,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2286,4,417,False
+828a65dd-d541-4115-8cf7-d5c903c4e2dc,7,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Ethiopia,0,2275,5,417,False
 830f40c7-7de4-4402-9d7f-50c0389c09dc,0,MiniMax-M3.1-Flash-Simple-Per-5,MiniMax-M3.1-Flash-Simple,Per-5,False,MiniMax-M3.1-Flash,The Netherlands,7,2850,3,379,True
 830f40c7-7de4-4402-9d7f-50c0389c09dc,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,4046,1,379,False
 830f40c7-7de4-4402-9d7f-50c0389c09dc,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,645,7,291,False
@@ -4919,6 +5103,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 84975404-e6e0-4a73-895a-1e75289b729f,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,3007,2,399,False
 84975404-e6e0-4a73-895a-1e75289b729f,6,Opus-5.5-Simple-Per-5,Opus-5.5-Simple,Per-5,False,opus,Austria,0,2304,4,399,False
 84975404-e6e0-4a73-895a-1e75289b729f,7,Opus-5.5-Simple-Per-5,Opus-5.5-Simple,Per-5,False,opus,Ethiopia,7,2396,3,399,True
+84a8ab4b-0524-4901-8b59-4e2b4eba6a87,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1287,8,407,False
+84a8ab4b-0524-4901-8b59-4e2b4eba6a87,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,1501,7,407,False
+84a8ab4b-0524-4901-8b59-4e2b4eba6a87,2,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,China,0,2118,6,407,False
+84a8ab4b-0524-4901-8b59-4e2b4eba6a87,3,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,Brazil,7,2766,3,407,True
+84a8ab4b-0524-4901-8b59-4e2b4eba6a87,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,2467,5,407,False
+84a8ab4b-0524-4901-8b59-4e2b4eba6a87,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,3057,1,407,False
+84a8ab4b-0524-4901-8b59-4e2b4eba6a87,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2660,4,407,False
+84a8ab4b-0524-4901-8b59-4e2b4eba6a87,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2902,2,407,False
 84b5e091-d31e-48af-98d5-27875d45e19b,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,2901,4,457,False
 84b5e091-d31e-48af-98d5-27875d45e19b,1,Null,Null,Every-turn,False,VPAI,The Zulus,0,2179,5,457,False
 84b5e091-d31e-48af-98d5-27875d45e19b,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,3504,2,457,True
@@ -5047,6 +5239,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 87c1cdc6-decc-44c4-a49f-cbe59ebda883,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1892,4,364,False
 87c1cdc6-decc-44c4-a49f-cbe59ebda883,6,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,False,sonnet,Morocco,0,2032,3,364,False
 87c1cdc6-decc-44c4-a49f-cbe59ebda883,7,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,False,sonnet,Songhai,7,1706,5,364,False
+87cc7ab6-9252-409e-819c-5cc1fb2d6239,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1904,3,345,False
+87cc7ab6-9252-409e-819c-5cc1fb2d6239,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,843,6,324,False
+87cc7ab6-9252-409e-819c-5cc1fb2d6239,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1846,4,345,False
+87cc7ab6-9252-409e-819c-5cc1fb2d6239,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,528,8,207,False
+87cc7ab6-9252-409e-819c-5cc1fb2d6239,4,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,Polynesia,0,3765,1,345,True
+87cc7ab6-9252-409e-819c-5cc1fb2d6239,5,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,Denmark,7,2276,2,345,False
+87cc7ab6-9252-409e-819c-5cc1fb2d6239,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,809,7,331,False
+87cc7ab6-9252-409e-819c-5cc1fb2d6239,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,1061,5,345,False
 87e741aa-e848-4bc4-9b69-54450272a215,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,887,7,392,False
 87e741aa-e848-4bc4-9b69-54450272a215,1,GLM-5.3-Flash-Simple,GLM-5.3-Flash-Simple,Every-turn,False,GLM-5.3-Flash,The Zulus,0,4942,1,427,False
 87e741aa-e848-4bc4-9b69-54450272a215,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,2022,5,427,False
@@ -5231,6 +5431,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 8c81647b-995d-45ac-b5fd-60ba2063210c,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,2264,4,429,False
 8c81647b-995d-45ac-b5fd-60ba2063210c,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1298,6,316,False
 8c81647b-995d-45ac-b5fd-60ba2063210c,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,2714,3,443,False
+8c92ead7-2202-4c7e-a664-61b0e5872492,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1185,8,346,False
+8c92ead7-2202-4c7e-a664-61b0e5872492,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2260,3,346,False
+8c92ead7-2202-4c7e-a664-61b0e5872492,2,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,False,opus,China,0,1746,6,346,False
+8c92ead7-2202-4c7e-a664-61b0e5872492,3,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,False,opus,Brazil,7,2812,1,346,True
+8c92ead7-2202-4c7e-a664-61b0e5872492,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,2022,4,346,False
+8c92ead7-2202-4c7e-a664-61b0e5872492,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,1186,7,346,False
+8c92ead7-2202-4c7e-a664-61b0e5872492,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2014,5,346,False
+8c92ead7-2202-4c7e-a664-61b0e5872492,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2277,2,346,False
 8ccf7012-d211-4236-ad5b-a010eaaa110b,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2500,3,408,False
 8ccf7012-d211-4236-ad5b-a010eaaa110b,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,1949,6,408,False
 8ccf7012-d211-4236-ad5b-a010eaaa110b,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1796,7,408,False
@@ -5383,6 +5591,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 900c9eba-602a-43a7-a474-6a08a64a162e,5,MiniMax-M2.7-Simple-Per-5,MiniMax-M2.7-Simple,Per-5,False,MiniMax-M2.7,Denmark,0,2588,3,369,False
 900c9eba-602a-43a7-a474-6a08a64a162e,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1750,5,369,False
 900c9eba-602a-43a7-a474-6a08a64a162e,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2933,2,369,True
+90e64321-1339-4f7d-91a8-b999b420b6f6,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,1595,3,314,False
+90e64321-1339-4f7d-91a8-b999b420b6f6,1,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,False,opus,The Ottomans,7,3149,1,314,False
+90e64321-1339-4f7d-91a8-b999b420b6f6,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,782,7,314,False
+90e64321-1339-4f7d-91a8-b999b420b6f6,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,1428,4,314,False
+90e64321-1339-4f7d-91a8-b999b420b6f6,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,746,8,314,False
+90e64321-1339-4f7d-91a8-b999b420b6f6,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1249,6,314,False
+90e64321-1339-4f7d-91a8-b999b420b6f6,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1412,5,314,False
+90e64321-1339-4f7d-91a8-b999b420b6f6,7,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,False,opus,Poland,0,2622,2,314,True
 91ae91e3-e38f-4890-bfcb-b29162be9955,0,GLM-5.3-Flash-Simple,GLM-5.3-Flash-Simple,Every-turn,False,GLM-5.3-Flash,France,0,846,7,289,False
 91ae91e3-e38f-4890-bfcb-b29162be9955,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3783,1,390,False
 91ae91e3-e38f-4890-bfcb-b29162be9955,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,2499,4,390,False
@@ -5511,6 +5727,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 9629170f-63ce-4a0b-b57a-4b4c5679affd,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,4236,1,426,False
 9629170f-63ce-4a0b-b57a-4b4c5679affd,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,3046,4,426,True
 9629170f-63ce-4a0b-b57a-4b4c5679affd,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,3509,2,426,False
+96646d87-cf08-4e61-847d-2e7157b6ee40,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1655,7,469,False
+96646d87-cf08-4e61-847d-2e7157b6ee40,1,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,The Zulus,7,2141,4,469,False
+96646d87-cf08-4e61-847d-2e7157b6ee40,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,6267,1,469,True
+96646d87-cf08-4e61-847d-2e7157b6ee40,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,5021,2,469,False
+96646d87-cf08-4e61-847d-2e7157b6ee40,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,1556,8,469,False
+96646d87-cf08-4e61-847d-2e7157b6ee40,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1965,6,469,False
+96646d87-cf08-4e61-847d-2e7157b6ee40,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,2005,5,469,False
+96646d87-cf08-4e61-847d-2e7157b6ee40,7,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Songhai,0,3267,3,469,False
 968be2d1-62b2-4d32-b915-f55858118acf,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1504,5,384,False
 968be2d1-62b2-4d32-b915-f55858118acf,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2531,3,384,False
 968be2d1-62b2-4d32-b915-f55858118acf,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,3856,1,384,True
@@ -5695,6 +5919,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 9b462183-7051-48b3-80fd-8652e050dbfd,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1471,7,481,False
 9b462183-7051-48b3-80fd-8652e050dbfd,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,2150,6,481,False
 9b462183-7051-48b3-80fd-8652e050dbfd,7,GPT-OSS-120B-Simple-Per-5,GPT-OSS-120B-Simple,Per-5,False,gpt-oss-120b,Songhai,0,3895,3,481,True
+9b7a4a59-2705-4632-b685-6ca773e1d3fe,0,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,The Netherlands,0,2218,6,421,False
+9b7a4a59-2705-4632-b685-6ca773e1d3fe,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,3930,2,421,True
+9b7a4a59-2705-4632-b685-6ca773e1d3fe,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1147,8,368,False
+9b7a4a59-2705-4632-b685-6ca773e1d3fe,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,2707,4,421,False
+9b7a4a59-2705-4632-b685-6ca773e1d3fe,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,1194,7,421,False
+9b7a4a59-2705-4632-b685-6ca773e1d3fe,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,2939,3,421,False
+9b7a4a59-2705-4632-b685-6ca773e1d3fe,6,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Arabia,7,2312,5,421,False
+9b7a4a59-2705-4632-b685-6ca773e1d3fe,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,4585,1,421,False
 9bd1d156-99d0-4eeb-a124-2448c267b170,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,6212,1,381,True
 9bd1d156-99d0-4eeb-a124-2448c267b170,1,Qwen-3.5-Simple-Per-5,Qwen-3.5-Simple,Per-5,False,Qwen-3.5,The Ottomans,7,3347,2,381,False
 9bd1d156-99d0-4eeb-a124-2448c267b170,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,486,8,381,False
@@ -5727,6 +5959,14 @@ game_id,player_id,player_type,strategist,condition,is_vanilla,model,civilization
 9c9b7151-fa4a-4142-98a4-78028b71e310,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,3372,1,393,False
 9c9b7151-fa4a-4142-98a4-78028b71e310,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2746,2,393,False
 9c9b7151-fa4a-4142-98a4-78028b71e310,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2685,3,393,True
+9cb5022e-03ee-4af3-8eb5-cc89ce4c2310,0,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,The Netherlands,7,2455,2,373,False
+9cb5022e-03ee-4af3-8eb5-cc89ce4c2310,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,3946,1,373,False
+9cb5022e-03ee-4af3-8eb5-cc89ce4c2310,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,2132,4,373,False
+9cb5022e-03ee-4af3-8eb5-cc89ce4c2310,3,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Spain,0,779,8,363,False
+9cb5022e-03ee-4af3-8eb5-cc89ce4c2310,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,1437,7,373,False
+9cb5022e-03ee-4af3-8eb5-cc89ce4c2310,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1478,6,373,False
+9cb5022e-03ee-4af3-8eb5-cc89ce4c2310,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2375,3,373,True
+9cb5022e-03ee-4af3-8eb5-cc89ce4c2310,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,1759,5,373,False
 9cc8c3b9-a609-4584-a8a6-bb1e9e8db6b2,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,2475,3,410,False
 9cc8c3b9-a609-4584-a8a6-bb1e9e8db6b2,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,1524,6,410,False
 9cc8c3b9-a609-4584-a8a6-bb1e9e8db6b2,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,3427,1,410,True
@@ -6119,6 +6359,14 @@ a6fa388e-8136-4159-888c-2112800b4025,4,Vanilla,Vanilla,Every-turn,True,VPAI,Poly
 a6fa388e-8136-4159-888c-2112800b4025,5,GPT-OSS-120B-Simple,GPT-OSS-120B-Simple,Every-turn,False,gpt-oss-120b,Denmark,0,1125,8,352,False
 a6fa388e-8136-4159-888c-2112800b4025,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2337,6,434,False
 a6fa388e-8136-4159-888c-2112800b4025,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2851,3,434,False
+a71f4187-e54b-4d5c-bdb0-9b03ec9bc86f,0,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,France,0,1094,7,347,False
+a71f4187-e54b-4d5c-bdb0-9b03ec9bc86f,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,1864,4,347,False
+a71f4187-e54b-4d5c-bdb0-9b03ec9bc86f,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,3426,1,347,True
+a71f4187-e54b-4d5c-bdb0-9b03ec9bc86f,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,1426,5,347,False
+a71f4187-e54b-4d5c-bdb0-9b03ec9bc86f,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,950,8,347,False
+a71f4187-e54b-4d5c-bdb0-9b03ec9bc86f,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2216,3,347,False
+a71f4187-e54b-4d5c-bdb0-9b03ec9bc86f,6,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Morocco,7,1178,6,347,False
+a71f4187-e54b-4d5c-bdb0-9b03ec9bc86f,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,2749,2,347,False
 a7459ac3-b514-4903-b18b-e40f3ac94e0c,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1800,4,460,False
 a7459ac3-b514-4903-b18b-e40f3ac94e0c,1,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,The Zulus,7,5843,1,464,False
 a7459ac3-b514-4903-b18b-e40f3ac94e0c,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1204,7,464,False
@@ -6295,6 +6543,14 @@ aca29efd-5b01-4b8b-9423-ae31d679abaf,4,Vanilla,Vanilla,Every-turn,True,VPAI,The 
 aca29efd-5b01-4b8b-9423-ae31d679abaf,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1862,5,398,False
 aca29efd-5b01-4b8b-9423-ae31d679abaf,6,Gemma-4-Simple,Gemma-4-Simple,Every-turn,False,Gemma-4,Arabia,0,1844,6,398,False
 aca29efd-5b01-4b8b-9423-ae31d679abaf,7,Gemma-4-Simple,Gemma-4-Simple,Every-turn,False,Gemma-4,Poland,7,1918,3,398,False
+acfa9d33-9739-4feb-9e55-2d2d5e3ee8ae,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1648,6,440,False
+acfa9d33-9739-4feb-9e55-2d2d5e3ee8ae,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,4524,1,440,False
+acfa9d33-9739-4feb-9e55-2d2d5e3ee8ae,2,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,China,7,2236,5,440,False
+acfa9d33-9739-4feb-9e55-2d2d5e3ee8ae,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,4344,3,440,False
+acfa9d33-9739-4feb-9e55-2d2d5e3ee8ae,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,750,8,294,False
+acfa9d33-9739-4feb-9e55-2d2d5e3ee8ae,5,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Austria,0,1118,7,256,False
+acfa9d33-9739-4feb-9e55-2d2d5e3ee8ae,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,2603,4,440,True
+acfa9d33-9739-4feb-9e55-2d2d5e3ee8ae,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,4380,2,440,False
 ad502194-f1aa-4f0c-bbea-ed50d46ebe67,0,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,False,sonnet,The Netherlands,0,1615,6,392,False
 ad502194-f1aa-4f0c-bbea-ed50d46ebe67,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,5510,1,392,True
 ad502194-f1aa-4f0c-bbea-ed50d46ebe67,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,2525,3,392,False
@@ -6335,6 +6591,14 @@ ada9a6b9-d96e-4c42-90ba-3d374c4a6c5d,4,Vanilla,Vanilla,Every-turn,True,VPAI,The 
 ada9a6b9-d96e-4c42-90ba-3d374c4a6c5d,5,GPT-6.1-Sol-Simple,GPT-6.1-Sol-Simple,Every-turn,False,gpt-6.1-sol,Brazil,0,2344,3,358,False
 ada9a6b9-d96e-4c42-90ba-3d374c4a6c5d,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1794,5,358,False
 ada9a6b9-d96e-4c42-90ba-3d374c4a6c5d,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,2995,2,358,False
+add0e108-015c-4da1-a8b3-3532c38c74bc,0,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Arabia,0,2667,3,420,False
+add0e108-015c-4da1-a8b3-3532c38c74bc,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,1929,5,420,False
+add0e108-015c-4da1-a8b3-3532c38c74bc,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,4257,2,420,True
+add0e108-015c-4da1-a8b3-3532c38c74bc,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1676,6,420,False
+add0e108-015c-4da1-a8b3-3532c38c74bc,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,5797,1,420,False
+add0e108-015c-4da1-a8b3-3532c38c74bc,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,1140,8,420,False
+add0e108-015c-4da1-a8b3-3532c38c74bc,6,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Austria,7,1178,7,292,False
+add0e108-015c-4da1-a8b3-3532c38c74bc,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2217,4,411,False
 aeac9f1b-8cda-4e81-a72a-dd3bf3ee1c09,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1186,7,380,False
 aeac9f1b-8cda-4e81-a72a-dd3bf3ee1c09,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2688,2,434,False
 aeac9f1b-8cda-4e81-a72a-dd3bf3ee1c09,2,Qwen-3.5-Simple-Per-5,Qwen-3.5-Simple,Per-5,False,Qwen-3.5,China,0,2325,3,405,False
@@ -6511,6 +6775,14 @@ b2dc63c9-4840-454b-bd43-b9770bca983f,4,Vanilla,Vanilla,Every-turn,True,VPAI,The 
 b2dc63c9-4840-454b-bd43-b9770bca983f,5,Qwen-3.6-27B-Simple,Qwen-3.6-27B-Simple,Every-turn,False,Qwen-3.6-27B,Brazil,0,1552,7,367,False
 b2dc63c9-4840-454b-bd43-b9770bca983f,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1741,6,367,False
 b2dc63c9-4840-454b-bd43-b9770bca983f,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,2065,3,367,False
+b2ffeab9-a2f6-4186-b18a-0b13428eaba3,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,1434,4,361,False
+b2ffeab9-a2f6-4186-b18a-0b13428eaba3,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,7287,1,361,True
+b2ffeab9-a2f6-4186-b18a-0b13428eaba3,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1033,8,361,False
+b2ffeab9-a2f6-4186-b18a-0b13428eaba3,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,1839,2,361,False
+b2ffeab9-a2f6-4186-b18a-0b13428eaba3,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,1468,3,361,False
+b2ffeab9-a2f6-4186-b18a-0b13428eaba3,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1317,6,361,False
+b2ffeab9-a2f6-4186-b18a-0b13428eaba3,6,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Arabia,0,1132,7,297,False
+b2ffeab9-a2f6-4186-b18a-0b13428eaba3,7,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Poland,7,1362,5,312,False
 b325db6d-8499-4dfe-9edd-9dd58c0eebe0,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,2260,4,423,False
 b325db6d-8499-4dfe-9edd-9dd58c0eebe0,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,4806,1,423,False
 b325db6d-8499-4dfe-9edd-9dd58c0eebe0,2,GPT-6-Luna-Simple-Agentic,GPT-6-Luna-Simple,Agentic,False,gpt-6-luna,China,7,3171,2,423,True
@@ -6519,6 +6791,14 @@ b325db6d-8499-4dfe-9edd-9dd58c0eebe0,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mong
 b325db6d-8499-4dfe-9edd-9dd58c0eebe0,5,GPT-6-Luna-Simple-Agentic,GPT-6-Luna-Simple,Agentic,False,gpt-6-luna,Austria,0,1103,8,423,False
 b325db6d-8499-4dfe-9edd-9dd58c0eebe0,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,2577,3,423,False
 b325db6d-8499-4dfe-9edd-9dd58c0eebe0,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,2035,5,423,False
+b32e1c23-5e32-4be4-9478-776efe4aaa76,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,3490,6,431,False
+b32e1c23-5e32-4be4-9478-776efe4aaa76,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3958,4,431,False
+b32e1c23-5e32-4be4-9478-776efe4aaa76,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,4994,2,431,False
+b32e1c23-5e32-4be4-9478-776efe4aaa76,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1924,8,431,False
+b32e1c23-5e32-4be4-9478-776efe4aaa76,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,3530,5,431,True
+b32e1c23-5e32-4be4-9478-776efe4aaa76,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,4098,3,431,False
+b32e1c23-5e32-4be4-9478-776efe4aaa76,6,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Austria,0,2664,7,431,False
+b32e1c23-5e32-4be4-9478-776efe4aaa76,7,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Ethiopia,7,5204,1,431,False
 b3718832-73c1-46a6-8e78-b38663ebd6d5,0,GPT-6.1-Sol-Simple-Per-5,GPT-6.1-Sol-Simple,Per-5,False,gpt-6.1-sol,Arabia,7,951,8,347,False
 b3718832-73c1-46a6-8e78-b38663ebd6d5,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,1915,6,350,False
 b3718832-73c1-46a6-8e78-b38663ebd6d5,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1304,7,350,False
@@ -6735,6 +7015,14 @@ b7dc8d59-483d-484c-b1cb-fc044ab6eae0,4,Vanilla,Vanilla,Every-turn,True,VPAI,Poly
 b7dc8d59-483d-484c-b1cb-fc044ab6eae0,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,1566,4,339,False
 b7dc8d59-483d-484c-b1cb-fc044ab6eae0,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2114,3,339,False
 b7dc8d59-483d-484c-b1cb-fc044ab6eae0,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2930,1,339,True
+b7ea1628-d53f-4df6-9d61-9760b8c284dc,0,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,France,0,692,8,449,False
+b7ea1628-d53f-4df6-9d61-9760b8c284dc,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,8074,1,490,True
+b7ea1628-d53f-4df6-9d61-9760b8c284dc,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1579,5,490,False
+b7ea1628-d53f-4df6-9d61-9760b8c284dc,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,848,7,271,False
+b7ea1628-d53f-4df6-9d61-9760b8c284dc,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,5163,3,490,False
+b7ea1628-d53f-4df6-9d61-9760b8c284dc,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1741,4,453,False
+b7ea1628-d53f-4df6-9d61-9760b8c284dc,6,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,Morocco,7,1336,6,490,False
+b7ea1628-d53f-4df6-9d61-9760b8c284dc,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,6438,2,490,False
 b7fd3eb4-5a10-486f-a257-d05512ad8507,0,Sonnet-5.5-Simple-Agentic,Sonnet-5.5-Simple,Agentic,False,sonnet,The Netherlands,7,2114,3,392,False
 b7fd3eb4-5a10-486f-a257-d05512ad8507,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,5020,1,392,True
 b7fd3eb4-5a10-486f-a257-d05512ad8507,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1249,7,392,False
@@ -7175,6 +7463,14 @@ c2f134d8-28ba-4b86-99a4-33e2cc369cbb,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mong
 c2f134d8-28ba-4b86-99a4-33e2cc369cbb,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2146,6,417,False
 c2f134d8-28ba-4b86-99a4-33e2cc369cbb,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,2660,5,417,False
 c2f134d8-28ba-4b86-99a4-33e2cc369cbb,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,4323,1,417,False
+c2fe2342-af44-49f6-9908-4595f6df85d0,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1124,7,369,False
+c2fe2342-af44-49f6-9908-4595f6df85d0,1,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,The Zulus,0,3552,3,437,False
+c2fe2342-af44-49f6-9908-4595f6df85d0,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,890,8,437,False
+c2fe2342-af44-49f6-9908-4595f6df85d0,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,3523,4,437,True
+c2fe2342-af44-49f6-9908-4595f6df85d0,4,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Polynesia,7,2736,5,437,False
+c2fe2342-af44-49f6-9908-4595f6df85d0,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,4535,2,437,False
+c2fe2342-af44-49f6-9908-4595f6df85d0,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2060,6,404,False
+c2fe2342-af44-49f6-9908-4595f6df85d0,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,5851,1,437,False
 c30f8727-d5a0-4f96-b4a0-0816eb28097c,0,GPT-6-Luna-Simple-Per-5,GPT-6-Luna-Simple,Per-5,False,gpt-6-luna,France,0,2152,4,375,False
 c30f8727-d5a0-4f96-b4a0-0816eb28097c,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2236,3,375,False
 c30f8727-d5a0-4f96-b4a0-0816eb28097c,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,2886,1,375,True
@@ -7343,6 +7639,14 @@ c689526a-d042-4e97-b935-13c37211076d,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mong
 c689526a-d042-4e97-b935-13c37211076d,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2083,4,354,False
 c689526a-d042-4e97-b935-13c37211076d,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,1497,5,354,False
 c689526a-d042-4e97-b935-13c37211076d,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,2259,3,354,False
+c734a946-f5e8-4fb6-bc76-87ef9153a95a,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,818,8,355,False
+c734a946-f5e8-4fb6-bc76-87ef9153a95a,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2031,6,386,False
+c734a946-f5e8-4fb6-bc76-87ef9153a95a,2,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,China,0,1799,7,386,False
+c734a946-f5e8-4fb6-bc76-87ef9153a95a,3,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,Brazil,7,2802,2,386,True
+c734a946-f5e8-4fb6-bc76-87ef9153a95a,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,3347,1,386,False
+c734a946-f5e8-4fb6-bc76-87ef9153a95a,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,2627,3,386,False
+c734a946-f5e8-4fb6-bc76-87ef9153a95a,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2202,4,386,False
+c734a946-f5e8-4fb6-bc76-87ef9153a95a,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2134,5,386,False
 c74ee541-305c-4ad6-a3a9-6e9919ca302c,0,Sonnet-5.5-Simple-Per-5,Sonnet-5.5-Simple,Per-5,False,sonnet,France,0,1279,7,352,False
 c74ee541-305c-4ad6-a3a9-6e9919ca302c,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2482,2,352,False
 c74ee541-305c-4ad6-a3a9-6e9919ca302c,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,3357,1,352,True
@@ -7351,6 +7655,14 @@ c74ee541-305c-4ad6-a3a9-6e9919ca302c,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mong
 c74ee541-305c-4ad6-a3a9-6e9919ca302c,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1679,5,352,False
 c74ee541-305c-4ad6-a3a9-6e9919ca302c,6,Sonnet-5.5-Simple-Per-5,Sonnet-5.5-Simple,Per-5,False,sonnet,Morocco,7,2018,4,352,False
 c74ee541-305c-4ad6-a3a9-6e9919ca302c,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,2457,3,352,False
+c79195c2-77fa-4cd4-aa1b-2d1e653a1ca2,0,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,France,0,1719,5,372,False
+c79195c2-77fa-4cd4-aa1b-2d1e653a1ca2,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2446,3,372,False
+c79195c2-77fa-4cd4-aa1b-2d1e653a1ca2,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,3368,1,372,True
+c79195c2-77fa-4cd4-aa1b-2d1e653a1ca2,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,2186,4,372,False
+c79195c2-77fa-4cd4-aa1b-2d1e653a1ca2,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,918,8,372,False
+c79195c2-77fa-4cd4-aa1b-2d1e653a1ca2,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,993,7,372,False
+c79195c2-77fa-4cd4-aa1b-2d1e653a1ca2,6,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Morocco,7,1219,6,343,False
+c79195c2-77fa-4cd4-aa1b-2d1e653a1ca2,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,3181,2,372,False
 c7b01a85-4128-448f-bfde-852cb56faefb,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,925,8,344,False
 c7b01a85-4128-448f-bfde-852cb56faefb,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,4463,3,496,False
 c7b01a85-4128-448f-bfde-852cb56faefb,2,Nemotron-3-Super-Simple,Nemotron-3-Super-Simple,Every-turn,False,Nemotron-3-Super,China,0,2616,6,496,False
@@ -7367,6 +7679,22 @@ c7bbd7a1-d2a1-47f4-adae-77e5e648f353,4,Vanilla,Vanilla,Every-turn,True,VPAI,The 
 c7bbd7a1-d2a1-47f4-adae-77e5e648f353,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,2683,4,421,False
 c7bbd7a1-d2a1-47f4-adae-77e5e648f353,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,2790,3,421,False
 c7bbd7a1-d2a1-47f4-adae-77e5e648f353,7,Qwen-3.8-27B-Simple,Qwen-3.8-27B-Simple,Every-turn,False,Qwen-3.8-27B,Poland,0,1344,7,321,False
+c7f56e64-cf38-47b3-9563-565eef7a1b0c,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1541,7,401,False
+c7f56e64-cf38-47b3-9563-565eef7a1b0c,1,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,False,opus,The Zulus,7,2658,3,401,False
+c7f56e64-cf38-47b3-9563-565eef7a1b0c,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1853,6,401,False
+c7f56e64-cf38-47b3-9563-565eef7a1b0c,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,879,8,401,False
+c7f56e64-cf38-47b3-9563-565eef7a1b0c,4,Vanilla,Vanilla,Every-turn,True,VPAI,Polynesia,-1,3930,1,401,True
+c7f56e64-cf38-47b3-9563-565eef7a1b0c,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,1988,5,401,False
+c7f56e64-cf38-47b3-9563-565eef7a1b0c,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2137,4,401,False
+c7f56e64-cf38-47b3-9563-565eef7a1b0c,7,Opus-5.5-Simple,Opus-5.5-Simple,Every-turn,False,opus,Ethiopia,0,2976,2,401,False
+c7f9d2f6-288b-4fe2-85b9-0346ccaff188,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,2038,5,420,False
+c7f9d2f6-288b-4fe2-85b9-0346ccaff188,1,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,The Ottomans,7,1592,7,420,False
+c7f9d2f6-288b-4fe2-85b9-0346ccaff188,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,4827,1,420,False
+c7f9d2f6-288b-4fe2-85b9-0346ccaff188,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,2091,3,420,False
+c7f9d2f6-288b-4fe2-85b9-0346ccaff188,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,1605,6,420,False
+c7f9d2f6-288b-4fe2-85b9-0346ccaff188,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,2986,2,420,True
+c7f9d2f6-288b-4fe2-85b9-0346ccaff188,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1022,8,420,False
+c7f9d2f6-288b-4fe2-85b9-0346ccaff188,7,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,Poland,0,2041,4,420,False
 c8588e1d-9cb2-41cf-ab66-520ddba8e119,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1425,7,337,False
 c8588e1d-9cb2-41cf-ab66-520ddba8e119,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2190,3,337,False
 c8588e1d-9cb2-41cf-ab66-520ddba8e119,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,2982,1,337,True
@@ -7615,6 +7943,14 @@ cf360bcd-3c55-4fb3-8bd1-4f902ca3fa1e,4,Vanilla,Vanilla,Every-turn,True,VPAI,Poly
 cf360bcd-3c55-4fb3-8bd1-4f902ca3fa1e,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,2476,2,376,False
 cf360bcd-3c55-4fb3-8bd1-4f902ca3fa1e,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2285,4,376,False
 cf360bcd-3c55-4fb3-8bd1-4f902ca3fa1e,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,1885,7,376,False
+cfb791c0-3fd8-4125-8b27-971c2642a121,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1505,7,463,False
+cfb791c0-3fd8-4125-8b27-971c2642a121,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,4423,2,463,False
+cfb791c0-3fd8-4125-8b27-971c2642a121,2,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,China,0,2393,5,463,False
+cfb791c0-3fd8-4125-8b27-971c2642a121,3,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Egypt,7,2629,4,463,False
+cfb791c0-3fd8-4125-8b27-971c2642a121,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,941,8,463,False
+cfb791c0-3fd8-4125-8b27-971c2642a121,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2919,3,463,False
+cfb791c0-3fd8-4125-8b27-971c2642a121,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,1914,6,389,False
+cfb791c0-3fd8-4125-8b27-971c2642a121,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,6845,1,463,True
 cfc23868-7c2d-4d1a-9736-74b3ee14db4e,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,882,8,399,False
 cfc23868-7c2d-4d1a-9736-74b3ee14db4e,1,DeepSeek-V4-Flash-Simple-Per-5,DeepSeek-V4-Flash-Simple,Per-5,False,DeepSeek-V4-Flash,The Zulus,7,1949,7,453,False
 cfc23868-7c2d-4d1a-9736-74b3ee14db4e,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,3087,4,453,False
@@ -7695,6 +8031,14 @@ d1773fc7-bdee-489e-9676-da0fe20aec3e,4,Vanilla,Vanilla,Every-turn,True,VPAI,The 
 d1773fc7-bdee-489e-9676-da0fe20aec3e,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,3210,4,429,False
 d1773fc7-bdee-489e-9676-da0fe20aec3e,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1887,5,427,False
 d1773fc7-bdee-489e-9676-da0fe20aec3e,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,5246,2,429,True
+d1c463fb-f1f2-4349-afd4-3d44f42a46c5,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1251,6,381,False
+d1c463fb-f1f2-4349-afd4-3d44f42a46c5,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,4794,2,433,False
+d1c463fb-f1f2-4349-afd4-3d44f42a46c5,2,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,China,7,4918,1,433,False
+d1c463fb-f1f2-4349-afd4-3d44f42a46c5,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,2866,4,433,True
+d1c463fb-f1f2-4349-afd4-3d44f42a46c5,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,818,8,321,False
+d1c463fb-f1f2-4349-afd4-3d44f42a46c5,5,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Austria,0,1077,7,404,False
+d1c463fb-f1f2-4349-afd4-3d44f42a46c5,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,1567,5,433,False
+d1c463fb-f1f2-4349-afd4-3d44f42a46c5,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,3603,3,433,False
 d1cdf5d8-d954-448b-8bc3-0cc3f4240451,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1396,8,428,False
 d1cdf5d8-d954-448b-8bc3-0cc3f4240451,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3881,4,428,False
 d1cdf5d8-d954-448b-8bc3-0cc3f4240451,2,GPT-6.1-Sol-Simple,GPT-6.1-Sol-Simple,Every-turn,False,gpt-6.1-sol,China,0,1722,7,428,False
@@ -7991,6 +8335,14 @@ d91617f7-881c-453a-b86f-628b604eca90,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mong
 d91617f7-881c-453a-b86f-628b604eca90,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,1779,4,374,False
 d91617f7-881c-453a-b86f-628b604eca90,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,2070,3,374,False
 d91617f7-881c-453a-b86f-628b604eca90,7,Qwen-3.8-Flash-Next-Simple,Qwen-3.8-Flash-Next-Simple,Every-turn,False,Qwen-3.8-Flash-Next,Songhai,0,2175,2,374,False
+d9474e63-9bb9-41a6-adf0-78b6714209f0,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1176,7,410,False
+d9474e63-9bb9-41a6-adf0-78b6714209f0,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3340,1,410,False
+d9474e63-9bb9-41a6-adf0-78b6714209f0,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,2769,4,410,False
+d9474e63-9bb9-41a6-adf0-78b6714209f0,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,1454,5,383,False
+d9474e63-9bb9-41a6-adf0-78b6714209f0,4,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Mongolia,0,513,8,240,False
+d9474e63-9bb9-41a6-adf0-78b6714209f0,5,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Austria,7,1238,6,380,False
+d9474e63-9bb9-41a6-adf0-78b6714209f0,6,Vanilla,Vanilla,Every-turn,True,VPAI,Morocco,-1,3157,2,410,True
+d9474e63-9bb9-41a6-adf0-78b6714209f0,7,Vanilla,Vanilla,Every-turn,True,VPAI,Songhai,-1,3040,3,410,False
 d95ea520-d557-409a-b55c-e4cb1694113d,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,3051,2,376,True
 d95ea520-d557-409a-b55c-e4cb1694113d,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,4289,1,376,False
 d95ea520-d557-409a-b55c-e4cb1694113d,2,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,2327,4,376,False
@@ -8415,6 +8767,14 @@ e3989a0c-f558-4138-9e62-f4f91f6646d3,4,Vanilla,Vanilla,Every-turn,True,VPAI,The 
 e3989a0c-f558-4138-9e62-f4f91f6646d3,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1745,4,390,False
 e3989a0c-f558-4138-9e62-f4f91f6646d3,6,GLM-5.3-Simple-Per-5,GLM-5.3-Simple,Per-5,False,GLM-5.3,Arabia,0,1306,7,297,False
 e3989a0c-f558-4138-9e62-f4f91f6646d3,7,GLM-5.3-Simple-Per-5,GLM-5.3-Simple,Per-5,False,GLM-5.3,Poland,7,6643,1,392,True
+e3d98a79-b303-48c3-809b-668af7272603,0,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,5333,2,479,True
+e3d98a79-b303-48c3-809b-668af7272603,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,6652,1,479,False
+e3d98a79-b303-48c3-809b-668af7272603,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1879,7,468,False
+e3d98a79-b303-48c3-809b-668af7272603,3,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1788,8,479,False
+e3d98a79-b303-48c3-809b-668af7272603,4,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Polynesia,0,2172,6,479,False
+e3d98a79-b303-48c3-809b-668af7272603,5,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Denmark,7,3357,4,479,False
+e3d98a79-b303-48c3-809b-668af7272603,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,3817,3,479,False
+e3d98a79-b303-48c3-809b-668af7272603,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,2828,5,479,False
 e4465db2-fdd0-4e40-b193-d27b1669ca5e,0,GPT-6.1-Sol-Simple,GPT-6.1-Sol-Simple,Every-turn,False,gpt-6.1-sol,Arabia,0,2037,4,402,False
 e4465db2-fdd0-4e40-b193-d27b1669ca5e,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,1574,8,382,False
 e4465db2-fdd0-4e40-b193-d27b1669ca5e,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,1834,7,402,False
@@ -9143,6 +9503,14 @@ f414d586-7283-4918-a34e-69f9ef0f9e75,4,Vanilla,Vanilla,Every-turn,True,VPAI,Poly
 f414d586-7283-4918-a34e-69f9ef0f9e75,5,Vanilla,Vanilla,Every-turn,True,VPAI,Denmark,-1,1612,8,427,False
 f414d586-7283-4918-a34e-69f9ef0f9e75,6,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,2507,4,427,False
 f414d586-7283-4918-a34e-69f9ef0f9e75,7,Vanilla,Vanilla,Every-turn,True,VPAI,Ethiopia,-1,4875,2,427,False
+f42ab4c1-2bfd-4d39-a705-5137215698c0,0,Vanilla,Vanilla,Every-turn,True,VPAI,The Netherlands,-1,2680,4,399,True
+f42ab4c1-2bfd-4d39-a705-5137215698c0,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Ottomans,-1,3805,2,399,False
+f42ab4c1-2bfd-4d39-a705-5137215698c0,2,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,France,7,529,8,399,False
+f42ab4c1-2bfd-4d39-a705-5137215698c0,3,Vanilla,Vanilla,Every-turn,True,VPAI,Spain,-1,3121,3,399,False
+f42ab4c1-2bfd-4d39-a705-5137215698c0,4,Vanilla,Vanilla,Every-turn,True,VPAI,The Aztecs,-1,1098,6,332,False
+f42ab4c1-2bfd-4d39-a705-5137215698c0,5,MiniMax-M3.1-Flash-Simple-Agentic,MiniMax-M3.1-Flash-Simple,Agentic,False,MiniMax-M3.1-Flash,Brazil,0,1016,7,399,False
+f42ab4c1-2bfd-4d39-a705-5137215698c0,6,Vanilla,Vanilla,Every-turn,True,VPAI,Arabia,-1,1495,5,395,False
+f42ab4c1-2bfd-4d39-a705-5137215698c0,7,Vanilla,Vanilla,Every-turn,True,VPAI,Poland,-1,4438,1,399,False
 f47630de-74d4-423e-8618-10e4d33129b2,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1297,7,343,False
 f47630de-74d4-423e-8618-10e4d33129b2,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,2198,4,343,False
 f47630de-74d4-423e-8618-10e4d33129b2,2,DeepSeek-V4.1-Flash-Simple,DeepSeek-V4.1-Flash-Simple,Every-turn,False,DeepSeek-V4.1-Flash,China,0,2916,1,343,True
@@ -9303,6 +9671,14 @@ f770d30d-c013-4377-aeb6-b543fa0d143e,4,Vanilla,Vanilla,Every-turn,True,VPAI,The 
 f770d30d-c013-4377-aeb6-b543fa0d143e,5,Vanilla,Vanilla,Every-turn,True,VPAI,Brazil,-1,1773,5,364,False
 f770d30d-c013-4377-aeb6-b543fa0d143e,6,GPT-6-Astra-Simple-Per-5,GPT-6-Astra-Simple,Per-5,False,gpt-6-astra,Arabia,0,1939,3,364,True
 f770d30d-c013-4377-aeb6-b543fa0d143e,7,GPT-6-Astra-Simple-Per-5,GPT-6-Astra-Simple,Per-5,False,gpt-6-astra,Poland,7,2592,2,364,False
+f7897b3d-d815-4743-ab28-e189e0ea4957,0,Vanilla,Vanilla,Every-turn,True,VPAI,France,-1,1862,6,445,False
+f7897b3d-d815-4743-ab28-e189e0ea4957,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3510,3,445,False
+f7897b3d-d815-4743-ab28-e189e0ea4957,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,3088,5,445,False
+f7897b3d-d815-4743-ab28-e189e0ea4957,3,Vanilla,Vanilla,Every-turn,True,VPAI,Egypt,-1,3160,4,445,False
+f7897b3d-d815-4743-ab28-e189e0ea4957,4,Vanilla,Vanilla,Every-turn,True,VPAI,Mongolia,-1,362,8,228,False
+f7897b3d-d815-4743-ab28-e189e0ea4957,5,Vanilla,Vanilla,Every-turn,True,VPAI,Austria,-1,5463,1,445,True
+f7897b3d-d815-4743-ab28-e189e0ea4957,6,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Morocco,0,1794,7,445,False
+f7897b3d-d815-4743-ab28-e189e0ea4957,7,DeepSeek-V4.1-Flash-1017-Simple-Agentic,DeepSeek-V4.1-Flash-1017-Simple,Agentic,False,DeepSeek-V4.1-Flash-1017,Songhai,7,4586,2,445,False
 f7f16c93-7410-463a-acf5-a959452db6ff,0,GLM-5.3-Simple,GLM-5.3-Simple,Every-turn,False,GLM-5.3,France,7,2030,6,427,False
 f7f16c93-7410-463a-acf5-a959452db6ff,1,Vanilla,Vanilla,Every-turn,True,VPAI,The Zulus,-1,3550,3,427,False
 f7f16c93-7410-463a-acf5-a959452db6ff,2,Vanilla,Vanilla,Every-turn,True,VPAI,China,-1,4106,1,427,False

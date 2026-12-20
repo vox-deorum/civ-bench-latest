@@ -1,4 +1,28 @@
 experiment,pathway,seed,player_id,civilization,cell_baseline,n_vanilla,win_rate,n_games,n_models,has_vanilla_baseline,vanilla_connected
+claude-opus-5.5-standard-fixed,implicit,1,0,Arabia,-5.284672779045461,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,1,1,The Zulus,-3.67279839449904,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,1,2,China,-4.917856006280339,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,1,3,Brazil,-3.019773391925188,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,1,4,Polynesia,-0.5289839972437579,6,0.3333333333333333,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,1,5,Denmark,-4.661352561288166,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,1,6,Austria,-1.188098586263903,6,0.5,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,1,7,Ethiopia,-1.5004503885499425,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,2,0,The Netherlands,-2.919020890363661,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,2,1,The Ottomans,0.2867280983264389,6,0.5,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,2,2,France,-5.533446154878535,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,2,3,Spain,-4.206222900955756,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,2,4,The Aztecs,-5.919131515234782,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,2,5,Brazil,-2.6438076810209448,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,2,6,Arabia,-4.177990953050418,6,0.1666666666666666,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,2,7,Poland,-1.9412943076633489,6,0.1666666666666666,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,3,0,France,-4.755951166854249,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,3,1,The Zulus,-2.330480995523837,6,0.1666666666666666,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,3,2,China,0.0689436939228061,6,0.8333333333333334,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,3,3,Egypt,-3.3426530994790977,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,3,4,Mongolia,-6.224134341614632,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,3,5,Austria,-2.829839203423715,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,3,6,Morocco,-4.242354379150206,6,0.0,8,3,True,True
+claude-opus-5.5-standard-fixed,implicit,3,7,Songhai,-2.577636446110087,6,0.0,8,3,True,True
 claude-opus-5.5-standard-fixed-per-5,implicit,1,0,Arabia,-5.88201260555048,6,0.0,8,3,True,True
 claude-opus-5.5-standard-fixed-per-5,implicit,1,1,The Zulus,-4.111158867489045,6,0.0,8,3,True,True
 claude-opus-5.5-standard-fixed-per-5,implicit,1,2,China,-4.872271779685239,6,0.0,8,3,True,True
@@ -47,14 +71,14 @@ claude-sonnet-5.5-standard-fixed,implicit,3,4,Mongolia,-5.565805910067081,6,0.0,
 claude-sonnet-5.5-standard-fixed,implicit,3,5,Austria,-2.4047789951338547,6,0.1666666666666666,8,3,True,True
 claude-sonnet-5.5-standard-fixed,implicit,3,6,Morocco,-4.073991207550935,6,0.0,8,3,True,True
 claude-sonnet-5.5-standard-fixed,implicit,3,7,Songhai,-2.9114318768375687,6,0.0,8,3,True,True
-claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,0,Arabia,-5.227246912248022,5,0.0,7,3,True,True
-claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,1,The Zulus,-2.7522614382228805,5,0.0,7,3,True,True
-claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,2,China,-5.144299323405884,5,0.0,7,3,True,True
-claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,3,Brazil,-4.07661088354442,5,0.0,7,3,True,True
-claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,4,Polynesia,0.1489186864849679,6,0.5,7,2,True,True
-claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,5,Denmark,-3.6077250481285503,6,0.0,7,2,True,True
-claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,6,Austria,-1.9319255051558817,5,0.4,7,3,True,True
-claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,7,Ethiopia,-1.4747493814838837,5,0.2,7,3,True,True
+claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,0,Arabia,-4.844429313658163,6,0.0,8,3,True,True
+claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,1,The Zulus,-2.5575955022253622,6,0.0,8,3,True,True
+claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,2,China,-5.007276297411727,6,0.0,8,3,True,True
+claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,3,Brazil,-3.802378678564144,6,0.0,8,3,True,True
+claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,4,Polynesia,0.1489186864849679,6,0.5,8,3,True,True
+claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,5,Denmark,-3.6077250481285503,6,0.0,8,3,True,True
+claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,6,Austria,-1.7218275653160855,6,0.5,8,3,True,True
+claude-sonnet-5.5-standard-fixed-files-per-5,implicit,1,7,Ethiopia,-1.4104922622342932,6,0.1666666666666666,8,3,True,True
 claude-sonnet-5.5-standard-fixed-files-per-5,implicit,2,0,The Netherlands,-2.343850676308536,6,0.1666666666666666,8,3,True,True
 claude-sonnet-5.5-standard-fixed-files-per-5,implicit,2,1,The Ottomans,0.3196241590652792,6,0.5,8,3,True,True
 claude-sonnet-5.5-standard-fixed-files-per-5,implicit,2,2,France,-5.620790456022941,6,0.0,8,3,True,True
@@ -143,6 +167,30 @@ deepseek-v4-flash-standard-fixed-per-5,implicit,3,4,Mongolia,-5.69589531768468,6
 deepseek-v4-flash-standard-fixed-per-5,implicit,3,5,Austria,-1.8619550118737105,6,0.1666666666666666,8,3,True,True
 deepseek-v4-flash-standard-fixed-per-5,implicit,3,6,Morocco,-3.666006228896341,6,0.0,8,3,True,True
 deepseek-v4-flash-standard-fixed-per-5,implicit,3,7,Songhai,-2.7047716549102616,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,1,0,Arabia,-4.715515013304761,6,0.1666666666666666,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,1,1,The Zulus,-3.017344419762584,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,1,2,China,-4.833018698540001,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,1,3,Brazil,-2.342741212438865,6,0.1666666666666666,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,1,4,Polynesia,-0.6814214376809069,6,0.6666666666666666,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,1,5,Denmark,-3.842888177439281,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,1,6,Austria,-1.659649294349859,6,0.1666666666666666,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,1,7,Ethiopia,-1.488694078535315,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,2,0,The Netherlands,-3.770943246347544,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,2,1,The Ottomans,0.8875346009786442,6,0.5,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,2,2,France,-6.094370935571383,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,2,3,Spain,-3.9480687749526417,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,2,4,The Aztecs,-5.689066951934812,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,2,5,Brazil,-3.304331805330177,6,0.1666666666666666,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,2,6,Arabia,-3.767202923666385,6,0.1666666666666666,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,2,7,Poland,-1.561917823282066,6,0.3333333333333333,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,3,0,France,-4.566658621478746,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,3,1,The Zulus,-2.6483956538147084,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,3,2,China,-1.281108028122261,6,0.5,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,3,3,Egypt,-1.7701133297573748,6,0.1666666666666666,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,3,4,Mongolia,-6.164541421600131,6,0.0,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,3,5,Austria,-1.8828723376919425,6,0.3333333333333333,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,3,6,Morocco,-2.7040277880168744,6,0.1666666666666666,8,3,True,True
+deepseek-v4.1-flash-1017-standard-fixed-files-per-5,implicit,3,7,Songhai,-1.2868948397535476,6,0.1666666666666666,8,3,True,True
 deepseek-v4.1-flash-1017-standard-fixed-per-5,implicit,1,0,Arabia,-4.08160069628621,6,0.0,8,3,True,True
 deepseek-v4.1-flash-1017-standard-fixed-per-5,implicit,1,1,The Zulus,-3.388117335650884,6,0.0,8,3,True,True
 deepseek-v4.1-flash-1017-standard-fixed-per-5,implicit,1,2,China,-4.803099139126552,6,0.0,8,3,True,True
@@ -383,6 +431,30 @@ glm-5.3-flash-standard-fixed-per-5,implicit,3,4,Mongolia,-6.068758008397292,6,0.
 glm-5.3-flash-standard-fixed-per-5,implicit,3,5,Austria,-1.9115696666763136,6,0.0,8,3,True,True
 glm-5.3-flash-standard-fixed-per-5,implicit,3,6,Morocco,-4.028099538967212,6,0.0,8,3,True,True
 glm-5.3-flash-standard-fixed-per-5,implicit,3,7,Songhai,-2.299292354169697,6,0.1666666666666666,8,3,True,True
+glm-5.3-standard-fixed,implicit,1,0,Arabia,-4.079176774629973,8,0.125,10,3,True,True
+glm-5.3-standard-fixed,implicit,1,1,The Zulus,-3.660723093099797,8,0.0,10,3,True,True
+glm-5.3-standard-fixed,implicit,1,2,China,-4.70715597355007,6,0.0,10,3,True,True
+glm-5.3-standard-fixed,implicit,1,3,Brazil,-4.200531942168249,6,0.0,10,3,True,True
+glm-5.3-standard-fixed,implicit,1,4,Polynesia,-0.3099057637866677,8,0.25,10,3,True,True
+glm-5.3-standard-fixed,implicit,1,5,Denmark,-3.9128142476660455,8,0.0,10,3,True,True
+glm-5.3-standard-fixed,implicit,1,6,Austria,-2.484416458878661,8,0.25,10,3,True,True
+glm-5.3-standard-fixed,implicit,1,7,Ethiopia,-2.688046067717667,8,0.0,10,3,True,True
+glm-5.3-standard-fixed,implicit,2,0,The Netherlands,-3.743257682098368,6,0.0,8,3,True,True
+glm-5.3-standard-fixed,implicit,2,1,The Ottomans,-0.2195781269030908,6,0.5,8,3,True,True
+glm-5.3-standard-fixed,implicit,2,2,France,-4.990373096345221,6,0.0,8,3,True,True
+glm-5.3-standard-fixed,implicit,2,3,Spain,-4.514377975750247,6,0.0,8,3,True,True
+glm-5.3-standard-fixed,implicit,2,4,The Aztecs,-5.8854883906379465,6,0.0,8,3,True,True
+glm-5.3-standard-fixed,implicit,2,5,Brazil,-2.9592688971405834,6,0.1666666666666666,8,3,True,True
+glm-5.3-standard-fixed,implicit,2,6,Arabia,-3.877762687989269,6,0.1666666666666666,8,3,True,True
+glm-5.3-standard-fixed,implicit,2,7,Poland,-2.527381105257453,6,0.0,8,3,True,True
+glm-5.3-standard-fixed,implicit,3,0,France,-4.6697488612827485,6,0.0,10,3,True,True
+glm-5.3-standard-fixed,implicit,3,1,The Zulus,-2.317668140043485,8,0.25,10,3,True,True
+glm-5.3-standard-fixed,implicit,3,2,China,-0.3874700254812028,8,0.625,10,3,True,True
+glm-5.3-standard-fixed,implicit,3,3,Egypt,-3.938123991784952,8,0.0,10,3,True,True
+glm-5.3-standard-fixed,implicit,3,4,Mongolia,-5.259418665588682,8,0.0,10,3,True,True
+glm-5.3-standard-fixed,implicit,3,5,Austria,-3.292568834940914,8,0.0,10,3,True,True
+glm-5.3-standard-fixed,implicit,3,6,Morocco,-2.9407230591177296,6,0.0,10,3,True,True
+glm-5.3-standard-fixed,implicit,3,7,Songhai,-2.2857325143094025,8,0.0,10,3,True,True
 glm-5.3-standard-fixed-per-5,implicit,1,0,Arabia,-5.806367626643355,6,0.0,8,3,True,True
 glm-5.3-standard-fixed-per-5,implicit,1,1,The Zulus,-4.160226420753258,6,0.0,8,3,True,True
 glm-5.3-standard-fixed-per-5,implicit,1,2,China,-3.8789307199438254,6,0.0,8,3,True,True
@@ -767,6 +839,30 @@ minimax-m3-standard-fixed-per-5,implicit,3,4,Mongolia,-5.395357003717055,6,0.0,8
 minimax-m3-standard-fixed-per-5,implicit,3,5,Austria,-2.0649815189236183,6,0.1666666666666666,8,3,True,True
 minimax-m3-standard-fixed-per-5,implicit,3,6,Morocco,-2.2671602673196958,6,0.3333333333333333,8,3,True,True
 minimax-m3-standard-fixed-per-5,implicit,3,7,Songhai,-2.31629843817698,6,0.0,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,1,0,Arabia,-4.487506606701413,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,1,1,The Zulus,-4.063971816705487,6,0.0,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,1,2,China,-4.121324376187785,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,1,3,Brazil,-3.1168101367556518,6,0.0,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,1,4,Polynesia,-0.2024042248801378,6,0.5,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,1,5,Denmark,-4.055897526210349,6,0.0,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,1,6,Austria,-2.1455388221053373,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,1,7,Ethiopia,-2.141566873236961,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,2,0,The Netherlands,-0.9891073165356716,6,0.6666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,2,1,The Ottomans,-0.4754310662021794,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,2,2,France,-4.66487875447053,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,2,3,Spain,-2.9104220525671938,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,2,4,The Aztecs,-5.277790258384495,6,0.0,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,2,5,Brazil,-3.484488662025582,6,0.0,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,2,6,Arabia,-3.625583847770077,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,2,7,Poland,-1.809378571077824,6,0.0,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,3,0,France,-4.361154561350822,6,0.0,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,3,1,The Zulus,-2.0943882200570347,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,3,2,China,-0.0743945371297752,6,0.8333333333333334,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,3,3,Egypt,-3.189144709921948,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,3,4,Mongolia,-5.697582573120708,6,0.0,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,3,5,Austria,-3.250121601753374,6,0.0,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,3,6,Morocco,-2.865193883872117,6,0.1666666666666666,8,3,True,True
+minimax-m3.1-flash-standard-fixed-files-per-5,implicit,3,7,Songhai,-1.9863048181617389,6,0.0,8,3,True,True
 minimax-m3.1-flash-standard-fixed-per-5,implicit,1,0,Arabia,-5.3730622465282245,6,0.0,8,3,True,True
 minimax-m3.1-flash-standard-fixed-per-5,implicit,1,1,The Zulus,-2.9848346034955937,6,0.0,8,3,True,True
 minimax-m3.1-flash-standard-fixed-per-5,implicit,1,2,China,-4.997346772442175,6,0.0,8,3,True,True
